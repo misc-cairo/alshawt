@@ -839,11 +839,10 @@
   }
 
   function todayBlock() {
-    if (typeof TODAY === 'undefined' || !TODAY || !TODAY.matches || !TODAY.matches.length) return '';
-    var list = TODAY.matches.slice().sort(function (a, b) { return new Date(a.start) - new Date(b.start); });
+    if (typeof TODAY === 'undefined' || !TODAY) return '';
+    var list = Array.isArray(TODAY.matches) ? TODAY.matches.slice().sort(function (a, b) { return new Date(a.start) - new Date(b.start); }) : [];
     var zam = [], rest = [];
     list.forEach(function (m) { ((m.home + m.away).indexOf('الزمالك') > -1 ? zam : rest).push(m); });
-    var isToday = cairoToday() === TODAY.day;
     var restBlock = (TODAY.rest && TODAY.rest.length)
       ? '<details class="more-matches"><summary>باقي ماتشات اليوم (' + String(TODAY.rest.length).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }) + ')</summary>' +
         TODAY.rest.map(function (m) {
@@ -853,16 +852,11 @@
         }).join('') +
         '</details>'
       : '';
-    var prev = TODAY.previous && TODAY.previous.matches && TODAY.previous.matches.length
-      ? '<div class="prev-head"><b>نتايج امبارح</b><span>' + esc(TODAY.previous.label) + '</span></div>' +
-        TODAY.previous.matches.map(matchRow).join('')
-      : '';
+    var empty = list.length ? '' : '<div class="note">' + esc(TODAY.emptyMessage || 'مفيش ماتشات دوري مصري النهاردة') + '</div>';
+    var stale = cairoToday() === TODAY.day ? '' : '<div class="note">دي بيانات ' + esc(TODAY.label) + ' — القسم بيتحدّث كل يوم.</div>';
     return '<section class="section"><div class="section-head"><h2>مباريات اليوم</h2>' +
       '<span class="board-sub">' + esc(TODAY.label) + ' — بتوقيت القاهرة</span></div>' +
-      zam.concat(rest).map(matchRow).join('') +
-      (isToday ? '' : '<div class="note">دي ماتشات ' + esc(TODAY.label) + ' — القسم بيتحدّث كل يوم.</div>') +
-      restBlock +
-      prev +
+      zam.concat(rest).map(matchRow).join('') + empty + restBlock + stale +
       '</section>';
   }
 
@@ -915,7 +909,7 @@
   function globalResultsBlock() {
     if (typeof GLOBAL_RESULTS === 'undefined' || !GLOBAL_RESULTS || !GLOBAL_RESULTS.length) return '';
     return '<section class="section"><div class="section-head"><h2>آخر النتائج</h2>' +
-      '<span class="board-sub">نتايج عالمية — مش أرشيف الزمالك</span></div>' +
+      '<span class="board-sub">نتايج الخميس ٢٤ ديسمبر — الدوري المصري وكأس تركيا</span></div>' +
       GLOBAL_RESULTS.map(globalResultRow).join('') +
       '</section>';
   }

@@ -1,5 +1,5 @@
 {
-  "v": "2026-12-25.114",
-  "built": "2026-12-25T08:17:46+02:00",
-  "note": "Daily source-only batch adds two attributed Dec25 Zamalek news updates. Round 12 results and verified table remain unchanged. No deployment or publication."
+  "v": "2026-12-25.115",
+  "built": "2026-12-25T09:52:58+02:00",
+  "note": "Corrected the Dec25 match section: no Egyptian Premier League matches today; moved Dec24 Egyptian and Turkish Cup results to Latest Results. Existing Dec25 news and the Dec27 Zamalek fixture are preserved. Source only; no deployment."
 }

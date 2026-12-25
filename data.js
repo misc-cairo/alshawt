@@ -3,10 +3,10 @@
    الأخبار: مصادر مصرية (اليوم السابع، صدى البلد، المصري اليوم، الوطن سبورت، وعي)
    الماتشات: دوري أبطال أفريقيا + الدوري المصري */
 
-const UPDATED = '2026-12-25T08:17:46+02:00';
+const UPDATED = '2026-12-25T09:52:58+02:00';
 
 /* رقم النسخة — لازم يطابق اللي في version.json عشان التحديث يشتغل */
-const APP_VERSION = '2026-12-25.114';
+const APP_VERSION = '2026-12-25.115';
 
 /* إعدادات التطبيق — مشروع Supabase (مجاني) */
 const SHAWT_CONFIG = {
@@ -230,134 +230,11 @@ const GLOBAL_NEWS = [
    أبرز ٨ ماتشات كحد أقصى في القايمة الأساسية، الزمالك دايمًا الأول لو بيلعب،
    وباقي ماتشات اليوم في قسم قابل للفتح تحته. */
 const TODAY = {
-  "day": "2026-12-24",
-  "label": "الخميس ٢٤ ديسمبر ٢٠٢٦",
-  "matches": [
-    {
-      "cat": "عالمي",
-      "comp": "كأس تركيا - الدور الخامس",
-      "home": "غازي عنتاب",
-      "away": "بالكيسيرسبور",
-      "start": "2026-12-24T12:00:00+02:00",
-      "status": "finished",
-      "venue": "",
-      "note": "TRT Spor",
-      "hs": 5,
-      "as": 0
-    },
-    {
-      "cat": "عالمي",
-      "comp": "كأس تركيا - الدور الخامس",
-      "home": "Keçiörengücü",
-      "away": "كوجالي سبور",
-      "start": "2026-12-24T14:00:00+02:00",
-      "status": "finished",
-      "venue": "",
-      "note": "Hürriyet",
-      "hs": 2,
-      "as": 4
-    },
-    {
-      "cat": "عالمي",
-      "comp": "كأس تركيا - الدور الخامس",
-      "home": "جوزتيبي",
-      "away": "تشوروم إف كيه",
-      "start": "2026-12-24T16:00:00+02:00",
-      "status": "finished",
-      "venue": "",
-      "note": "Habertürk, after extra time",
-      "hs": 0,
-      "as": 1
-    },
-    {
-      "cat": "الدوري المصري",
-      "comp": "الدوري المصري - الجولة ١٢",
-      "home": "الاتحاد السكندري",
-      "away": "زد",
-      "start": "2026-12-24T17:00:00+02:00",
-      "status": "finished",
-      "venue": "استاد الإسكندرية",
-      "note": "Ahram Online; Egyptian Premier League",
-      "hs": 2,
-      "as": 0
-    },
-    {
-      "cat": "عالمي",
-      "comp": "كأس تركيا - الدور الخامس",
-      "home": "طرابزون سبور",
-      "away": "سيبات جينتشليك سبور",
-      "start": "2026-12-24T18:00:00+02:00",
-      "status": "finished",
-      "venue": "",
-      "note": "Trabzonspor official site",
-      "hs": 4,
-      "as": 1
-    },
-    {
-      "cat": "عالمي",
-      "comp": "كأس تركيا - الدور الخامس",
-      "home": "بشكتاش",
-      "away": "إسكيشير سبور",
-      "start": "2026-12-24T19:30:00+02:00",
-      "status": "finished",
-      "venue": "",
-      "note": "Anadolu Agency",
-      "hs": 5,
-      "as": 0
-    },
-    {
-      "cat": "الدوري المصري",
-      "comp": "الدوري المصري - الجولة ١٢",
-      "home": "سيراميكا كليوباترا",
-      "away": "الأهلي",
-      "start": "2026-12-24T20:00:00+02:00",
-      "status": "finished",
-      "venue": "ملعب المقاولون العرب",
-      "note": "Ahram Online; Maspero",
-      "hs": 2,
-      "as": 2
-    },
-    {
-      "cat": "الدوري المصري",
-      "comp": "الدوري المصري - الجولة ١٢",
-      "home": "بتروجت",
-      "away": "مودرن سبورت",
-      "start": "2026-12-24T20:00:00+02:00",
-      "status": "finished",
-      "venue": "استاد السويس الجديد",
-      "note": "Ahram Online; Maspero",
-      "hs": 0,
-      "as": 1
-    }
-  ],
+  "day": "2026-12-25",
+  "label": "الجمعة ٢٥ ديسمبر ٢٠٢٦",
+  "matches": [],
   "rest": [],
-  "previous": {
-    "label": "الأربعاء ٢٣ ديسمبر",
-    "matches": [
-      {
-        "cat": "الدوري المصري",
-        "comp": "الدوري المصري - الجولة ١٢",
-        "home": "المصري",
-        "away": "الجونة",
-        "status": "finished",
-        "hs": 5,
-        "as": 2,
-        "venue": "استاد السويس",
-        "note": "النتيجة بحسب الأهرام."
-      },
-      {
-        "cat": "الدوري المصري",
-        "comp": "الدوري المصري - الجولة ١٢",
-        "home": "سموحة",
-        "away": "بيراميدز",
-        "status": "finished",
-        "hs": 0,
-        "as": 0,
-        "venue": "استاد برج العرب",
-        "note": "النتيجة بحسب الأهرام."
-      }
-    ]
-  }
+  "emptyMessage": "مفيش ماتشات دوري مصري النهاردة"
 };;
 /* صفوف توقعات تجريبية (تجارب صاحبة الصفحة) — بتفضل في قاعدة البيانات لكن مش بتظهر
    في ليدر بورد التوقعات العام */
@@ -787,11 +664,14 @@ const PAST_MATCHES = [
 /* نتايج عالمية — مش أرشيف الزمالك. بتظهر في قسم «آخر النتائج» في صفحة الماتشات.
    المصادر: فيفا (مركز الماتش) + BBC Sport، ١٦ ديسمبر ٢٠٢٦ */
 const GLOBAL_RESULTS = [
-{"id": "gaziantep-balikesir-turkish-cup-2026-12-24", "home": "غازي عنتاب", "away": "بالكيسيرسبور", "hs": 5, "as": 0, "comp": "كأس تركيا — الدور الخامس", "dateLabel": "٢٤ ديسمبر", "note": "غازي عنتاب تأهل إلى دور الـ١٦.", "src": "TRT Spor", "srcUrl": "https://www.trtspor.com.tr/haber/futbol/gaziantep-fk-balikesirsporu-farkli-gecti-34679184"},
-{"id": "keciorengucu-kocaelispor-turkish-cup-2026-12-24", "home": "Keçiörengücü", "away": "كوجالي سبور", "hs": 2, "as": 4, "comp": "كأس تركيا — الدور الخامس", "dateLabel": "٢٤ ديسمبر", "note": "كوجالي سبور تأهل إلى دور الـ١٦.", "src": "Hürriyet", "srcUrl": "https://www.hurriyet.com.tr/sporarena/ankara-keciorengucu-2-4-kocaelispor-mac-sonucu-ziraat-turkiye-kupasi-43425017"},
-{"id": "goztepe-corum-turkish-cup-2026-12-24", "home": "جوزتيبي", "away": "تشوروم إف كيه", "hs": 0, "as": 1, "comp": "كأس تركيا — الدور الخامس", "dateLabel": "٢٤ ديسمبر", "note": "تشوروم فاز بعد الوقت الإضافي وتأهل إلى دور الـ١٦.", "src": "Habertürk", "srcUrl": "https://www.haberturk.com/spor/goztepe-corum-fk-mac-sonucu-iste-goztepe-corum-fk-maci-ozeti-ve-golleri-ziraat-turkiye-kupasi-3937626"},
-{"id": "trabzonspor-sebat-turkish-cup-2026-12-24", "home": "طرابزون سبور", "away": "سيبات جينتشليك سبور", "hs": 4, "as": 1, "comp": "كأس تركيا — الدور الخامس", "dateLabel": "٢٤ ديسمبر", "note": "طرابزون سبور تأهل إلى دور الـ١٦.", "src": "Trabzonspor", "srcUrl": "https://www.trabzonspor.org.tr/en/news/trabzonspor-4-1-sebat-spor-kulubu-24-12-2026"},
+{"id": "egypt-round12-petrojet-modern-2026-12-24", "home": "بتروجت", "away": "مودرن سبورت", "hs": 0, "as": 1, "comp": "الدوري المصري - الجولة ١٢", "dateLabel": "٢٤ ديسمبر", "venue": "استاد السويس الجديد", "src": "Ahram Online; Maspero", "srcUrl": "https://english.ahram.org.eg/NewsContentP/6/586409/Sports/Egyptian-Premier-League-results-amp;-scorers-Match.aspx"},
+{"id": "egypt-round12-ceramica-ahly-2026-12-24", "home": "سيراميكا كليوباترا", "away": "الأهلي", "hs": 2, "as": 2, "comp": "الدوري المصري - الجولة ١٢", "dateLabel": "٢٤ ديسمبر", "venue": "ملعب المقاولون العرب", "src": "Ahram Online; Maspero", "srcUrl": "https://english.ahram.org.eg/NewsContentP/6/586409/Sports/Egyptian-Premier-League-results-amp;-scorers-Match.aspx"},
 {"id": "besiktas-eskisehirspor-turkish-cup-2026-12-24", "home": "بشكتاش", "away": "إسكيشير سبور", "hs": 5, "as": 0, "comp": "كأس تركيا — الدور الخامس", "dateLabel": "٢٤ ديسمبر", "note": "بشكتاش تأهل إلى دور الـ١٦.", "src": "Anadolu Agency", "srcUrl": "https://aa.com.tr/tr/spor/besiktas-ziraat-turkiye-kupasinda-son-16-turuna-yukseldi/4170404"},
+{"id": "trabzonspor-sebat-turkish-cup-2026-12-24", "home": "طرابزون سبور", "away": "سيبات جينتشليك سبور", "hs": 4, "as": 1, "comp": "كأس تركيا — الدور الخامس", "dateLabel": "٢٤ ديسمبر", "note": "طرابزون سبور تأهل إلى دور الـ١٦.", "src": "Trabzonspor", "srcUrl": "https://www.trabzonspor.org.tr/en/news/trabzonspor-4-1-sebat-spor-kulubu-24-12-2026"},
+{"id": "egypt-round12-ittihad-zed-2026-12-24", "home": "الاتحاد السكندري", "away": "زد", "hs": 2, "as": 0, "comp": "الدوري المصري - الجولة ١٢", "dateLabel": "٢٤ ديسمبر", "venue": "استاد الإسكندرية", "src": "Ahram Online; Egyptian Premier League", "srcUrl": "https://english.ahram.org.eg/NewsContentP/6/586409/Sports/Egyptian-Premier-League-results-amp;-scorers-Match.aspx"},
+{"id": "goztepe-corum-turkish-cup-2026-12-24", "home": "جوزتيبي", "away": "تشوروم إف كيه", "hs": 0, "as": 1, "comp": "كأس تركيا — الدور الخامس", "dateLabel": "٢٤ ديسمبر", "note": "تشوروم فاز بعد الوقت الإضافي وتأهل إلى دور الـ١٦.", "src": "Habertürk", "srcUrl": "https://www.haberturk.com/spor/goztepe-corum-fk-mac-sonucu-iste-goztepe-corum-fk-maci-ozeti-ve-golleri-ziraat-turkiye-kupasi-3937626"},
+{"id": "keciorengucu-kocaelispor-turkish-cup-2026-12-24", "home": "Keçiörengücü", "away": "كوجالي سبور", "hs": 2, "as": 4, "comp": "كأس تركيا — الدور الخامس", "dateLabel": "٢٤ ديسمبر", "note": "كوجالي سبور تأهل إلى دور الـ١٦.", "src": "Hürriyet", "srcUrl": "https://www.hurriyet.com.tr/sporarena/ankara-keciorengucu-2-4-kocaelispor-mac-sonucu-ziraat-turkiye-kupasi-43425017"},
+{"id": "gaziantep-balikesir-turkish-cup-2026-12-24", "home": "غازي عنتاب", "away": "بالكيسيرسبور", "hs": 5, "as": 0, "comp": "كأس تركيا — الدور الخامس", "dateLabel": "٢٤ ديسمبر", "note": "غازي عنتاب تأهل إلى دور الـ١٦.", "src": "TRT Spor", "srcUrl": "https://www.trtspor.com.tr/haber/futbol/gaziantep-fk-balikesirsporu-farkli-gecti-34679184"},
 {"id": "al-ahli-al-nassr-saudi-super-cup-2026-12-23", "home": "الأهلي السعودي", "away": "النصر", "hs": 1, "as": 3, "comp": "نهائي كأس السوبر السعودي", "dateLabel": "٢٣ ديسمبر", "note": "رونالدو سجل من ركلة جزاء في فوز النصر باللقب.", "src": "BBC Sport", "srcUrl": "https://www.bbc.com/sport/football/articles/cwdrrdlv1z56o"},
 {"id": "olympiacos-aek-greek-super-league-2026-12-23", "home": "أولمبياكوس", "away": "آيك أثينا", "hs": 1, "as": 1, "comp": "الدوري اليوناني - الجولة ١٣", "dateLabel": "٢٣ ديسمبر", "src": "AEK FC", "srcUrl": "https://www.aekfc.gr/newsdetails/olympiakos-aek-20-5-135309.htm?lang=el&path=1152407043"},
 {"id": "galatasaray-mus-spor-turkish-cup-2026-12-23", "home": "جالاتا سراي", "away": "موش سبور", "hs": 7, "as": 0, "comp": "كأس تركيا - الدور الخامس", "dateLabel": "٢٣ ديسمبر", "note": "تأهل جالاتا سراي إلى دور الـ١٦.", "src": "Galatasaray", "srcUrl": "https://www.galatasaray.org/haber/futbol/turkiye-kupasi/galatasaray-7-0-mus-spor/61710"},
