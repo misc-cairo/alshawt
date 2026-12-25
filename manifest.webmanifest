@@ -1,0 +1,19 @@
+{
+  "name": "الشوط التالت",
+  "short_name": "الشوط التالت",
+  "description": "كل حلقات الشوط التالت، آخر أخبار الزمالك، مواعيد الماتشات، وتوقعات الجمهور.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0A1A2F",
+  "theme_color": "#0A1A2F",
+  "categories": ["sports", "news", "entertainment"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
