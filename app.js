@@ -909,7 +909,7 @@
   function globalResultsBlock() {
     if (typeof GLOBAL_RESULTS === 'undefined' || !GLOBAL_RESULTS || !GLOBAL_RESULTS.length) return '';
     return '<section class="section"><div class="section-head"><h2>آخر النتائج</h2>' +
-      '<span class="board-sub">نتايج الخميس ٢٤ ديسمبر — الدوري المصري وكأس تركيا</span></div>' +
+      '<span class="board-sub">نتايج مختارة حتى ٢٥ ديسمبر — مصر وتركيا والإمارات والجزائر</span></div>' +
       GLOBAL_RESULTS.map(globalResultRow).join('') +
       '</section>';
   }
