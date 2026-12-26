@@ -852,11 +852,15 @@
         }).join('') +
         '</details>'
       : '';
+    var prev = (TODAY.previous && Array.isArray(TODAY.previous.matches) && TODAY.previous.matches.length)
+      ? '<div class="prev-head"><b>نتايج امبارح</b><span>' + esc(TODAY.previous.label || '') + '</span></div>' +
+        TODAY.previous.matches.map(matchRow).join('')
+      : '';
     var empty = list.length ? '' : '<div class="note">' + esc(TODAY.emptyMessage || 'مفيش ماتشات دوري مصري النهاردة') + '</div>';
     var stale = cairoToday() === TODAY.day ? '' : '<div class="note">دي بيانات ' + esc(TODAY.label) + ' — القسم بيتحدّث كل يوم.</div>';
     return '<section class="section"><div class="section-head"><h2>مباريات اليوم</h2>' +
       '<span class="board-sub">' + esc(TODAY.label) + ' — بتوقيت القاهرة</span></div>' +
-      zam.concat(rest).map(matchRow).join('') + empty + restBlock + stale +
+      zam.concat(rest).map(matchRow).join('') + empty + restBlock + stale + prev +
       '</section>';
   }
 
