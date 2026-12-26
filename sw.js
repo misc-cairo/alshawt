@@ -2,7 +2,7 @@
    رقم الكاش بييجي من version.json نفسه، فكل إصدار جديد بيفتح كاش جديد ويمسح القديم
    من غير ما حد يفتكر يزوّد رقم بشكل يدوي */
 
-const FALLBACK_CACHE = 'shawt-2026-12-26.119';
+const FALLBACK_CACHE = 'shawt-2026-12-26.118';
 let ACTIVE_CACHE = FALLBACK_CACHE;
 
 const SHELL = [
