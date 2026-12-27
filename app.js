@@ -173,6 +173,9 @@
     if (m.status === 'finished') return matchHasScore(m);
     return matchHasScore(m);
   }
+  function predictionClosed(m) {
+    return !!m && (m.status === 'finished' || matchEnded(m));
+  }
   function ratingSummaryFor(id) { return (state.ratingSummary && state.ratingSummary[id]) || null; }
   function bestByRatings(id) {
     var l = ratingSummaryFor(id);
@@ -1199,7 +1202,7 @@
       { id: 'board', label: 'الترتيب العام' },
       { id: 'prizes', label: 'الجايزة' }
     ];
-    return '<div class="page-head"><h1>التوقعات</h1><p>' + (matchEnded(NEXT_MATCH) ? 'الماتش خلص؛ شوف نتيجة توقعك ومكانك في الترتيب.' : 'توقع نتيجة الماتش الجاي، واعرف مكانك في ترتيب الجمهور.') + '</p></div>' +
+    return '<div class="page-head"><h1>التوقعات</h1><p>' + (predictionClosed(NEXT_MATCH) ? 'انتهى التوقع. النتيجة النهائية ظاهرة هنا.' : 'توقع نتيجة الماتش الجاي، واعرف مكانك في ترتيب الجمهور.') + '</p></div>' +
       '<div class="seg" role="tablist">' + tabs.map(function (t) {
         return '<button data-ptab="' + t.id + '" class="' + (state.ptab === t.id ? 'on' : '') + '" role="tab">' + t.label + '</button>';
       }).join('') + '</div>' +
@@ -1215,6 +1218,10 @@
   function mineTab() {
     var m = NEXT_MATCH;
     var pred = myPrediction();
+    var ended = predictionClosed(m);
+    var predScoreKnown = !!pred && Number.isFinite(pred.hs) && Number.isFinite(pred.as);
+    var predPoints = predScoreKnown ? pointsFor(pred.pick, pred.hs, pred.as, resultsMap()[m.id], pred.best) : null;
+    var predScoreText = predScoreKnown ? (pred.hs + ' - ' + pred.as) : '—';
     var stats = totalPoints();
     var res = resultsMap();
     var preds = predictions();
@@ -1237,29 +1244,36 @@
       '</div>' +
 
       '<div class="card card-gold">' +
-      '<div class="match-top"><span class="pill">' + esc(m.competition) + '</span><span>' + esc(fmtDay(m.start)) + '</span></div>' +
+      '<div class="match-top"><span class="pill">' + esc(m.competition) + '</span><span>' + (ended ? 'انتهى التوقع' : esc(fmtDay(m.start))) + '</span></div>' +
       '<div class="teams"><span class="team">' + esc(m.home) + '</span><span class="vs">ضد</span><span class="team">' + esc(m.away) + '</span></div>' +
       '<div class="match-when">' + esc(fmtFullDate(m.start)) + ' — بتوقيت القاهرة</div>' +
+      (ended
+        ? '<div class="score-label">النتيجة النهائية</div>' + resultRow(m) +
+          (pred
+            ? '<div class="note">توقعك السابق قبل المباراة: <b>' + esc(pickLabel(m, pred.pick)) + '</b> · <span dir="ltr">' + esc(predScoreText) + '</span>' +
+              (predPoints !== null ? ' · ' + esc(String(predPoints)) + ' نقطة' : '') + '</div>'
+            : '<div class="note">انتهى التوقع. لم يكن هناك توقع محفوظ قبل بداية المباراة.</div>')
+        : '<div class="score-label">النتيجة المتوقعة</div>' +
+          '<div class="score-row">' +
+          '<div class="score-side"><div class="score-team">' + esc(m.home) + '</div>' + stepper('hs', hs) + '</div>' +
+          '<span class="score-sep">—</span>' +
+          '<div class="score-side"><div class="score-team">' + esc(m.away) + '</div>' + stepper('as', as) + '</div>' +
+          '</div>' +
+          '<div class="pick-out" id="pick-out">' + pickOutHtml(m, hs, as) + '</div>') +
 
-      '<div class="score-label">النتيجة المتوقعة</div>' +
-      '<div class="score-row">' +
-      '<div class="score-side"><div class="score-team">' + esc(m.home) + '</div>' + stepper('hs', hs) + '</div>' +
-      '<span class="score-sep">—</span>' +
-      '<div class="score-side"><div class="score-team">' + esc(m.away) + '</div>' + stepper('as', as) + '</div>' +
-      '</div>' +
-      '<div class="pick-out" id="pick-out">' + pickOutHtml(m, hs, as) + '</div>' +
-
-      (players.length ?
+      (!ended && players.length ?
         '<div class="best-q">مين هيكون أحسن لاعب؟</div>' +
         '<div class="best-opts" id="best-opts">' + players.map(function (p) {
           return '<button type="button" class="best-opt' + (best === p ? ' on' : '') + '" data-best="' + esc(p) + '">' + esc(p) + '</button>';
         }).join('') + '</div>' : '') +
 
-      '<button class="btn red block" id="print-ticket" style="margin-top:18px">اطبع تذكرتي</button>' +
-      '<p class="muted small" style="text-align:center;margin:10px 0 0">التذكرة بتظهرلك قبل ما تبعتها — تقدر تشوفها وتحفظها صورة.</p>' +
+      (ended
+        ? '<div class="btn ghost block" style="margin-top:18px">انتهى التوقع</div>'
+        : '<button class="btn red block" id="print-ticket" style="margin-top:18px">اطبع تذكرتي</button>' +
+          '<p class="muted small" style="text-align:center;margin:10px 0 0">التذكرة بتظهرلك قبل ما تبعتها — تقدر تشوفها وتحفظها صورة.</p>') +
       '</div>' +
 
-      (printed ? ticketBlock(m, hs, as, best, alias, !!(pred && pred.sent)) : '') +
+      (printed && !ended ? ticketBlock(m, hs, as, best, alias, !!(pred && pred.sent)) : '') +
 
       '<section class="section"><div class="section-head"><h2>النقاط</h2><a href="#/predict/prizes">القواعد كاملة</a></div>' + rulesBlock() + '</section>' +
 
@@ -1602,6 +1616,7 @@
   }
 
   function saveFlow() {
+    if (predictionClosed(NEXT_MATCH)) { toast('انتهى التوقع', 'err'); return; }
     var hs = parseInt((document.getElementById('out-hs') || {}).textContent, 10);
     var as = parseInt((document.getElementById('out-as') || {}).textContent, 10);
     if (isNaN(hs)) hs = 0;
@@ -1849,6 +1864,7 @@
 
     var printBtn = document.getElementById('print-ticket');
     if (printBtn) printBtn.onclick = function () {
+      if (predictionClosed(NEXT_MATCH)) { toast('انتهى التوقع', 'err'); return; }
       if (document.querySelector('.best-opt') && !document.querySelector('.best-opt.on')) { toast('اختار أحسن لاعب الأول', 'err'); return; }
       /* نحفظ المسودة على الجهاز عشان التذكرة تطلع بنفس الأرقام */
       var hs = parseInt((document.getElementById('out-hs') || {}).textContent, 10);

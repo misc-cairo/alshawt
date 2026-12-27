@@ -1,5 +1,5 @@
 {
-  "v": "2026-12-27.122",
-  "built": "2026-12-27T22:06:16+02:00",
-  "note": "Immediate football-only fix: prevent missing-score match cards from displaying invalid scores/draws; verified official full-time result Pyramids 1-0 Zamalek. Egyptian standings unchanged while Round 13 remains incomplete. No deployment."
+  "v": "2026-12-27.123",
+  "built": "2026-12-27T22:09:36+02:00",
+  "note": "Close match predictions as soon as a match is finished. The existing pre-match prediction remains read-only; show the final score. No league-table change. No deployment."
 }
