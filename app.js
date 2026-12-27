@@ -164,12 +164,14 @@
   var RATE_MIN_VOTES = 3;
   var MATCH_MINUTES = 115;
 
+  function matchHasScore(m) {
+    return !!m && Number.isFinite(m.hs) && Number.isFinite(m.as);
+  }
   function matchEnded(m) {
-    if (!m || !m.start) return false;
-    if (typeof m.hs === 'number' && typeof m.as === 'number') return true;
-    var t = new Date(m.start).getTime();
-    if (!t) return false;
-    return Date.now() >= t + MATCH_MINUTES * 60 * 1000;
+    if (!m) return false;
+    if (m.status === 'live') return false;
+    if (m.status === 'finished') return matchHasScore(m);
+    return matchHasScore(m);
   }
   function ratingSummaryFor(id) { return (state.ratingSummary && state.ratingSummary[id]) || null; }
   function bestByRatings(id) {
@@ -507,6 +509,16 @@
         '<div class="btn-row"><a class="btn ghost" style="flex:1" href="#/matches">تفاصيل المباراة</a></div>' +
         '</div>';
     }
+    if (m.status === 'live' || m.status === 'finished') {
+      var statusLabel = m.status === 'live' ? 'المباراة جارية' : 'النتيجة تُحدّث';
+      return '<div class="card card-gold">' +
+        '<div class="match-top"><span class="pill">' + esc(m.competition) + '</span><span>' + statusLabel + '</span></div>' +
+        '<div class="teams"><span class="team">' + esc(m.home) + '</span><span class="vs">ضد</span><span class="team">' + esc(m.away) + '</span></div>' +
+        '<div class="match-when">' + statusLabel + ' — ' + esc(fmtFullDate(m.start)) + ' — بتوقيت القاهرة</div>' +
+        '<div class="meta-grid"><div class="meta-row">' + icon('pin') + '<span>الملعب: <b>' + esc(m.venue) + '</b></span></div></div>' +
+        '<div class="btn-row"><a class="btn ghost" style="flex:1" href="#/matches">تفاصيل المباراة</a></div>' +
+        '</div>';
+    }
     return '<div class="card card-gold">' +
       '<div class="match-top"><span class="pill">' + esc(m.competition) + '</span><span>' + esc(fmtDay(m.start)) + '</span></div>' +
       '<div class="teams"><span class="team">' + esc(m.home) + '</span><span class="vs">ضد</span><span class="team">' + esc(m.away) + '</span></div>' +
@@ -810,20 +822,26 @@
 
   function matchRow(m) {
     var zam = (m.home + m.away).indexOf('الزمالك') > -1;
-    var st = m.status || (typeof m.hs === 'number' && typeof m.as === 'number' ? 'finished' : 'scheduled');
+    var hasScore = matchHasScore(m);
+    var st = m.status || (hasScore ? 'finished' : 'scheduled');
+    if (st === 'finished' && !hasScore) st = 'updating';
     var right;
-    if (st === 'live') {
+    if (st === 'live' && hasScore) {
       right = '<div class="m-score live" dir="ltr">' + m.hs + ' - ' + m.as + '</div>' +
-        '<span class="m-live"><i></i>' + (m.minute ? 'د ' + m.minute : 'مباشر') + '</span>';
-    } else if (st === 'finished') {
+        '<span class="m-live"><i></i>' + (m.minute ? 'د ' + esc(m.minute) : 'مباشر') + '</span>';
+    } else if (st === 'live') {
+      right = '<span class="m-live"><i></i>المباراة جارية</span>';
+    } else if (st === 'finished' && hasScore) {
       right = '<div class="m-score" dir="ltr">' + m.hs + ' - ' + m.as + '</div>' +
         '<span class="m-status">انتهت</span>';
+    } else if (st === 'updating') {
+      right = '<span class="m-status">النتيجة تُحدّث</span>';
     } else {
       right = '<div class="m-time">' + esc(fmtClock(m.start)) + '</div>' +
-        '<span class="m-cat">' + esc(m.cat) + '</span>';
+        '<span class="m-cat">' + esc(m.cat || '') + '</span>';
     }
     var badge = '';
-    if (zam && st === 'finished') {
+    if (zam && st === 'finished' && hasScore) {
       var zamHome = m.home.indexOf('الزمالك') > -1;
       var zs = zamHome ? m.hs : m.as, os = zamHome ? m.as : m.hs;
       badge = zs > os ? '<b class="m-res win">فوز الزمالك</b>'
@@ -955,6 +973,11 @@
   }
 
   function resultRow(p) {
+    if (!matchHasScore(p)) {
+      return '<div class="result-row"><div style="min-width:0"><div>' + esc(p.home || '') + ' × ' + esc(p.away || '') + '</div>' +
+        '<div class="muted small">' + esc(p.competition || '') + ' — ' + esc(fmtDate(p.start)) + ' · النتيجة تُحدّث</div></div>' +
+        '<div class="score">النتيجة تُحدّث</div></div>';
+    }
     var zamHome = p.home.indexOf('الزمالك') > -1;
     var zs = zamHome ? p.hs : p.as;
     var os = zamHome ? p.as : p.hs;

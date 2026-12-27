@@ -1,5 +1,5 @@
 {
-  "v": "2026-12-26.121",
-  "built": "2026-12-27T20:02:31+02:00",
-  "note": "Immediate football-only source package for Dec 27: official Zamalek first-team lineup, new official channel Short, and Coventry-Chelsea final result. No deployment."
+  "v": "2026-12-27.122",
+  "built": "2026-12-27T22:06:16+02:00",
+  "note": "Immediate football-only fix: prevent missing-score match cards from displaying invalid scores/draws; verified official full-time result Pyramids 1-0 Zamalek. Egyptian standings unchanged while Round 13 remains incomplete. No deployment."
 }
