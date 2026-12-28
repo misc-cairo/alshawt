@@ -1,5 +1,5 @@
 {
-  "v": "2026-12-27.123",
-  "built": "2026-12-27T22:09:36+02:00",
-  "note": "Close match predictions as soon as a match is finished. The existing pre-match prediction remains read-only; show the final score. No league-table change. No deployment."
+  "v": "2026-12-28.124",
+  "built": "2026-12-28T08:30:13+02:00",
+  "note": "Daily football batch: new official Al-Shawt uploads, Zamalek post-match reports, and completed Premier League results. Egyptian Round 13 is incomplete; standings unchanged. Source only; not deployed."
 }
