@@ -3,10 +3,10 @@
    الأخبار: مصادر مصرية (اليوم السابع، صدى البلد، المصري اليوم، الوطن سبورت، وعي)
    الماتشات: دوري أبطال أفريقيا + الدوري المصري */
 
-const UPDATED = '2026-12-28T08:53:45+02:00';
+const UPDATED = '2026-12-28T22:55:14+02:00';
 
 /* رقم النسخة — لازم يطابق اللي في version.json عشان التحديث يشتغل */
-const APP_VERSION = '2026-12-28.125';
+const APP_VERSION = '2026-12-28.126';
 
 /* إعدادات التطبيق — مشروع Supabase (مجاني) */
 const SHAWT_CONFIG = {
@@ -117,6 +117,7 @@ const NEWS = [
 const GLOBAL_CATS = ['الكل', 'إنجليزي', 'إسباني', 'أبطال أوروبا', 'الدوري المصري', 'أفريقي', 'عالمي'];
 
 const GLOBAL_NEWS = [
+  {"t": "اتحاد الكرة أجّل نشر تحليل الحالات التحكيمية لمباريات الجولة ١٢، وقال إنه سيعرض التحليل مع حالات الجولة ١٣ بسبب ضغط المواعيد واختبارات الحكام.", "s": "الاتحاد المصري لكرة القدم", "cat": "الدوري المصري", "d": "2026-12-27", "u": "https://efa.com.eg/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D8%AD%D9%83%D8%A7%D9%85-%D8%AA%D9%82%D8%B1%D8%B1-%D8%AA%D8%A3%D8%AC%D9%8A%D9%84-%D8%A7%D9%84%D8%AA%D8%AD%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%AA%D8%AD%D9%83%D9%8A%D9%85%D9%8A-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%8012-%D8%A8%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A/"},
   {"t": "أرسنال يؤكد توقيع بيرو هينكابي عقدًا طويل الأمد، مع بقاء الإجراءات التنظيمية. وبي بي سي تذكر أن العقد يمتد حتى 2032.", "s": "Arsenal FC، BBC Sport، AP", "cat": "إنجليزي", "d": "2026-12-23", "trend": true, "u": "https://www.arsenal.com/news/piero-hincapie-signs-new-long-term-contract-akmD26i3Kefy"},
   {"t": "بي بي سي: مانشستر يونايتد يدرس التحرك لضم إيفان توني من الأهلي السعودي. لم يتخذ النادي قرارًا بعد، ومطالب اللاعب المالية قد تكون عائقًا.", "s": "BBC Sport", "cat": "إنجليزي", "d": "2026-12-23", "trend": true, "u": "https://www.bbc.com/sport/football/articles/ck5yyjr3pzv2o"},
   {"t": "النصر يفوز على الأهلي 3-1 ويتوج بكأس السوبر السعودي. ESPN يذكر أن رونالدو غادر الملعب بعد نحو أربع دقائق من هدفه، وسبب الانزعاج البدني لم يتأكد بعد.", "s": "ESPN، كووورة", "cat": "عالمي", "d": "2026-12-23", "trend": true, "u": "https://espndeportes.espn.com/futbol/nota/_/id/17671481/cristiano-ronaldo-marco-el-gol-992-de-su-carrera-le-dio-un-titulo-a-al-nassr-y-salio-lesionado"},
@@ -223,8 +224,10 @@ const TODAY = {
       "away": "أبو قير للأسمدة",
       "comp": "الدوري المصري - الجولة ١٣",
       "start": "2026-12-28T17:00:00+02:00",
-      "status": "scheduled",
-      "venue": "استاد عثمان أحمد عثمان"
+      "status": "finished",
+      "venue": "استاد عثمان أحمد عثمان",
+      "hs": 1,
+      "as": 0
     },
     {
       "id": "egypl-2026-12-28-gouna-ghazl",
@@ -232,8 +235,10 @@ const TODAY = {
       "away": "غزل المحلة",
       "comp": "الدوري المصري - الجولة ١٣",
       "start": "2026-12-28T17:00:00+02:00",
-      "status": "scheduled",
-      "venue": "استاد خالد بشارة"
+      "status": "finished",
+      "venue": "استاد خالد بشارة",
+      "hs": 0,
+      "as": 1
     },
     {
       "id": "egypl-2026-12-28-canal-petrojet",
@@ -241,8 +246,10 @@ const TODAY = {
       "away": "بتروجت",
       "comp": "الدوري المصري - الجولة ١٣",
       "start": "2026-12-28T20:00:00+02:00",
-      "status": "scheduled",
-      "venue": "استاد هيئة قناة السويس"
+      "status": "finished",
+      "venue": "استاد هيئة قناة السويس",
+      "hs": 0,
+      "as": 0
     },
     {
       "id": "egypl-2026-12-28-ahly-ittihad",
@@ -250,8 +257,10 @@ const TODAY = {
       "away": "الاتحاد السكندري",
       "comp": "الدوري المصري - الجولة ١٣",
       "start": "2026-12-28T20:00:00+02:00",
-      "status": "scheduled",
-      "venue": "استاد السلام"
+      "status": "finished",
+      "venue": "استاد السلام",
+      "hs": 3,
+      "as": 0
     }
   ],
   "rest": [],
@@ -264,6 +273,14 @@ const TODAY = {
     {
       "name": "Ahram Online",
       "url": "https://english.ahram.org.eg/NewsContentP/6/586706/Sports/Egyptian-Premier-League-fixtures-amp;-results-Matc.aspx"
+    },
+    {
+      "name": "Youm7",
+      "url": "https://www.youm7.com/story/2026/12/28/%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D8%A7%D9%84%D8%B3%D9%84%D8%A8%D9%8A-%D9%8A%D8%AD%D8%B3%D9%85-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A9-%D9%88%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3-%D8%A8%D8%AA%D8%B1%D9%88%D8%AC%D9%8A%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A/7672329"
+    },
+    {
+      "name": "El Balad",
+      "url": "https://www.elbalad.news/7235486"
     }
   ],
   "previous": {
