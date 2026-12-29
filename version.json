@@ -1,5 +1,5 @@
 {
-  "v": "2026-12-29.128",
-  "built": "2026-12-29T18:13:13+02:00",
-  "note": "Immediate source-only update: official EFA Appeals Committee decision on Moatamed Gamal. Five-demands club-position statement remains first. Round 13 is incomplete; standings unchanged."
+  "v": "2026-12-29.129",
+  "built": "2026-12-29T19:12:00+02:00",
+  "note": "Marker-only correction after 2026-12-29.128: align APP_VERSION, UPDATED, four index.html cache-busting references, version.json, and worker cache fallback. All app news, matches, and standings content is unchanged."
 }
