@@ -1,5 +1,5 @@
 {
-  "v": "2026-12-29.130",
-  "built": "2026-12-29T23:14:09+02:00",
-  "note": "Immediate football-only source package after official Egyptian Premier League Round 13 completion: all ten results added, official 20-team standings refreshed after every club played 13 matches. No deployment."
+  "v": "2026-12-29.131",
+  "built": "2026-12-29T23:19:41+02:00",
+  "note": "Correction: restore the official Dec 27 Pyramids 1-0 Zamalek final to Zamalek recent-results cards, preserving the original match ID and home-away orientation for existing predictions. Round 13 standings and all results remain unchanged. Source only; no deployment."
 }

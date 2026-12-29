@@ -3,10 +3,10 @@
    الأخبار: مصادر مصرية (اليوم السابع، صدى البلد، المصري اليوم، الوطن سبورت، وعي)
    الماتشات: دوري أبطال أفريقيا + الدوري المصري */
 
-const UPDATED = '2026-12-29T23:14:09+02:00';
+const UPDATED = '2026-12-29T23:19:41+02:00';
 
 /* رقم النسخة — لازم يطابق اللي في version.json عشان التحديث يشتغل */
-const APP_VERSION = '2026-12-29.130';
+const APP_VERSION = '2026-12-29.131';
 
 /* إعدادات التطبيق — مشروع Supabase (مجاني) */
 const SHAWT_CONFIG = {
@@ -707,6 +707,21 @@ const NEXT_MATCH = {
 };
 
 const PAST_MATCHES = [
+{
+  "id": "zam-pyramids-2026-12-27",
+  "home": "بيراميدز",
+  "away": "الزمالك",
+  "competition": "الدوري المصري - الجولة ١٣",
+  "venue": "ستاد الدفاع الجوي",
+  "channel": "",
+  "start": "2026-12-27T20:00:00+02:00",
+  "status": "finished",
+  "hs": 1,
+  "as": 0,
+  "ratingsLocked": true,
+  "source": "الموقع الرسمي لنادي الزمالك",
+  "sourceUrl": "https://www.zamaleksc.com/"
+},
 {
   "id": "zam-talaea-el-geish-2026-12-23",
   "home": "الزمالك",
