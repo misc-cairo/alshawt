@@ -671,13 +671,13 @@
       '<h1 class="hero-title">الشوط التالت</h1>' +
       '<p class="hero-sub">كل حلقاتك في مكان واحد، أخبار الزمالك أول بأول، مواعيد الماتشات، وتوقعات الجمهور بترتيب عام.</p>' +
       '<div class="hero-cta">' +
-      '<a class="btn gold" href="' + (matchEnded(NEXT_MATCH) ? '#/matches' : '#/predict') + '">' + (matchEnded(NEXT_MATCH) ? 'نتيجة المباراة' : (pred ? 'توقعك اتحفظ ✓' : 'توقع الماتش الجاي')) + '</a>' +
+      '<a class="btn gold" href="' + (matchEnded(NEXT_MATCH) ? '#/matches' : '#/predict') + '">' + (matchEnded(NEXT_MATCH) ? 'نتيجة المباراة' : (pred ? 'توقعك اتحفظ ✓' : 'توقع أقرب ماتش مؤكد في الدوري')) + '</a>' +
       '<a class="btn ghost" href="#/episodes">شوف الحلقات</a>' +
       '</div></section>' +
 
       introVideoBlock() +
 
-      '<section class="section"><div class="section-head"><h2>' + (matchEnded(NEXT_MATCH) ? 'آخر ماتش' : 'الماتش الجاي') + '</h2><a href="#/matches">التفاصيل</a></div>' +
+      '<section class="section"><div class="section-head"><h2>' + (matchEnded(NEXT_MATCH) ? 'آخر ماتش' : 'أقرب ماتش مؤكد في الدوري') + '</h2><a href="#/matches">التفاصيل</a></div>' +
       nextMatchCard() + '</section>' +
 
       '<section class="section"><div class="section-head"><h2>توقعاتك</h2><a href="#/predict">الترتيب العام</a></div>' +
@@ -887,7 +887,7 @@
 
   function matchesView() {
     var tabs = [{ id: 'games', label: 'الماتشات' }, { id: 'ratings', label: 'تقييم اللاعبين' }, { id: 'table', label: 'ترتيب الدوري' }];
-    return '<div class="page-head"><h1>الماتشات</h1><p>' + (matchEnded(NEXT_MATCH) ? 'آخر ماتش، مباريات اليوم، نتايج الزمالك، وترتيب الدوري.' : 'الماتش الجاي، مباريات اليوم، نتايج الزمالك، وترتيب الدوري.') + '</p></div>' +
+    return '<div class="page-head"><h1>الماتشات</h1><p>' + (matchEnded(NEXT_MATCH) ? 'آخر ماتش، مباريات اليوم، نتايج الزمالك، وترتيب الدوري.' : 'أقرب ماتش مؤكد في الدوري، مباريات اليوم، نتايج الزمالك، وترتيب الدوري.') + '</p></div>' +
       '<div class="seg">' + tabs.map(function (t) {
         return '<button data-mtab="' + t.id + '" class="' + (state.mtab === t.id ? 'on' : '') + '">' + t.label + '</button>';
       }).join('') + '</div>' +
@@ -934,7 +934,7 @@
   function globalResultsBlock() {
     if (typeof GLOBAL_RESULTS === 'undefined' || !GLOBAL_RESULTS || !GLOBAL_RESULTS.length) return '';
     return '<section class="section"><div class="section-head"><h2>آخر النتائج</h2>' +
-      '<span class="board-sub">نتايج مختارة حتى ٢٧ ديسمبر — مصر وإنجلترا واليابان والإمارات والجزائر</span></div>' +
+      '<span class="board-sub">نتايج مختارة حتى ٢٨ ديسمبر — مصر وإنجلترا واليابان والإمارات والجزائر</span></div>' +
       GLOBAL_RESULTS.map(globalResultRow).join('') +
       '</section>';
   }
@@ -1202,7 +1202,7 @@
       { id: 'board', label: 'الترتيب العام' },
       { id: 'prizes', label: 'الجايزة' }
     ];
-    return '<div class="page-head"><h1>التوقعات</h1><p>' + (predictionClosed(NEXT_MATCH) ? 'انتهى التوقع. النتيجة النهائية ظاهرة هنا.' : 'توقع نتيجة الماتش الجاي، واعرف مكانك في ترتيب الجمهور.') + '</p></div>' +
+    return '<div class="page-head"><h1>التوقعات</h1><p>' + (predictionClosed(NEXT_MATCH) ? 'انتهى التوقع. النتيجة النهائية ظاهرة هنا.' : 'توقع نتيجة أقرب ماتش مؤكد في الدوري، واعرف مكانك في ترتيب الجمهور.') + '</p></div>' +
       '<div class="seg" role="tablist">' + tabs.map(function (t) {
         return '<button data-ptab="' + t.id + '" class="' + (state.ptab === t.id ? 'on' : '') + '" role="tab">' + t.label + '</button>';
       }).join('') + '</div>' +
