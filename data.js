@@ -3,10 +3,10 @@
    الأخبار: مصادر مصرية (اليوم السابع، صدى البلد، المصري اليوم، الوطن سبورت، وعي)
    الماتشات: دوري أبطال أفريقيا + الدوري المصري */
 
-const UPDATED = '2026-12-29T23:19:41+02:00';
+const UPDATED = '2026-12-30T01:15:04+02:00';
 
 /* رقم النسخة — لازم يطابق اللي في version.json عشان التحديث يشتغل */
-const APP_VERSION = '2026-12-29.131';
+const APP_VERSION = '2026-12-30.132';
 
 /* إعدادات التطبيق — مشروع Supabase (مجاني) */
 const SHAWT_CONFIG = {
@@ -227,96 +227,43 @@ const GLOBAL_NEWS = [
    وباقي ماتشات اليوم في قسم قابل للفتح تحته. */
 /* مباريات اليوم والنتائج السابقة: جدول الجولة ١٣ من اتحاد الكرة والأهرام؛ النتائج من مصادرها الرسمية */
 const TODAY = {
-  "day": "2026-12-29",
-  "label": "الثلاثاء ٢٩ ديسمبر ٢٠٢٦",
-  "matches": [
-    {
-      "id": "egypl-2026-12-29-wadi-degla-asyut-petroleum",
-      "home": "وادي دجلة",
-      "away": "بترول أسيوط",
-      "comp": "الدوري المصري - الجولة ١٣",
-      "start": "2026-12-29T17:00:00+02:00",
-      "status": "finished",
-      "hs": 1,
-      "as": 1
-    },
-    {
-      "id": "egypl-2026-12-29-talaea-ceramica",
-      "home": "طلائع الجيش",
-      "away": "سيراميكا كليوباترا",
-      "comp": "الدوري المصري - الجولة ١٣",
-      "start": "2026-12-29T17:00:00+02:00",
-      "status": "finished",
-      "hs": 1,
-      "as": 1
-    },
-    {
-      "id": "egypl-2026-12-29-modern-masry",
-      "home": "مودرن سبورت",
-      "away": "المصري",
-      "comp": "الدوري المصري - الجولة ١٣",
-      "start": "2026-12-29T20:00:00+02:00",
-      "status": "finished",
-      "hs": 0,
-      "as": 0
-    },
-    {
-      "id": "egypl-2026-12-29-zed-smouha",
-      "home": "زد",
-      "away": "سموحة",
-      "comp": "الدوري المصري - الجولة ١٣",
-      "start": "2026-12-29T20:00:00+02:00",
-      "status": "finished",
-      "hs": 1,
-      "as": 0
-    }
-  ],
+  "day": "2026-12-30",
+  "label": "الأربعاء ٣٠ ديسمبر ٢٠٢٦",
+  "matches": [],
   "rest": [],
-  "emptyMessage": "",
+  "emptyMessage": "مفيش ماتشات في الدوري المصري النهاردة",
   "sources": [
     {
       "name": "رابطة الأندية المصرية المحترفة",
       "url": "https://www.egyptianproleague.com/league/matches"
-    },
-    {
-      "name": "رابطة الأندية المصرية المحترفة",
-      "url": "https://www.egyptianproleague.com/league/standing"
-    },
-    {
-      "name": "Ahram Online",
-      "url": "https://english.ahram.org.eg/NewsContent/6/51/586706/Sports/Egyptian-Football/Egyptian-Premier-League-fixtures-amp;-results-Matc.aspx"
-    },
-    {
-      "name": "YallaKora",
-      "url": "https://www.yallakora.com/egyptian-league/3031/news/580140/"
     }
   ],
   "previous": {
-    "label": "الاثنين ٢٨ ديسمبر",
+    "label": "الثلاثاء ٢٩ ديسمبر",
     "matches": [
       {
         "cat": "الدوري المصري",
         "comp": "الدوري المصري - الجولة ١٣",
-        "home": "المقاولون العرب",
-        "away": "أبو قير للأسمدة",
+        "home": "وادي دجلة",
+        "away": "بترول أسيوط",
         "status": "finished",
         "hs": 1,
-        "as": 0
-      },
-      {
-        "cat": "الدوري المصري",
-        "comp": "الدوري المصري - الجولة ١٣",
-        "home": "الجونة",
-        "away": "غزل المحلة",
-        "status": "finished",
-        "hs": 0,
         "as": 1
       },
       {
         "cat": "الدوري المصري",
         "comp": "الدوري المصري - الجولة ١٣",
-        "home": "القناة",
-        "away": "بتروجت",
+        "home": "طلائع الجيش",
+        "away": "سيراميكا كليوباترا",
+        "status": "finished",
+        "hs": 1,
+        "as": 1
+      },
+      {
+        "cat": "الدوري المصري",
+        "comp": "الدوري المصري - الجولة ١٣",
+        "home": "مودرن سبورت",
+        "away": "المصري",
         "status": "finished",
         "hs": 0,
         "as": 0
@@ -324,29 +271,17 @@ const TODAY = {
       {
         "cat": "الدوري المصري",
         "comp": "الدوري المصري - الجولة ١٣",
-        "home": "الأهلي",
-        "away": "الاتحاد السكندري",
+        "home": "زد",
+        "away": "سموحة",
         "status": "finished",
-        "hs": 3,
+        "hs": 1,
         "as": 0
       }
     ],
     "sources": [
       {
-        "name": "Ahram Online",
-        "url": "https://english.ahram.org.eg/NewsContent/6/51/586706/Sports/Egyptian-Football/Egyptian-Premier-League-fixtures-amp;-results-Matc.aspx"
-      },
-      {
-        "name": "Youm7",
-        "url": "https://www.youm7.com/story/2026/12/29/%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%89-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%8013-%D8%A8%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A/7670990"
-      },
-      {
-        "name": "Youm7",
-        "url": "https://www.youm7.com/story/2026/12/28/%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D8%A7%D9%84%D8%B3%D9%84%D8%A8%D9%8A-%D9%8A%D8%AD%D8%B3%D9%85-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A9-%D9%88%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3-%D8%A8%D8%AA%D8%B1%D9%88%D8%AC%D9%8A%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A/7672329"
-      },
-      {
-        "name": "El Balad",
-        "url": "https://www.elbalad.news/7235486"
+        "name": "رابطة الأندية المصرية المحترفة",
+        "url": "https://www.egyptianproleague.com/league/matches"
       }
     ]
   }
@@ -703,6 +638,35 @@ const NEXT_MATCH = {
   "sources": [
     "https://www.zamaleksc.com/",
     "https://egyptianproleague.com/team/23/detials/2/matches"
+  ]
+};
+
+const CUP_MATCH = {
+  "id": "zam-sharqia-enppi-cup-2026-12-31",
+  "home": "الزمالك",
+  "away": "الشرقية إنبي",
+  "competition": "كأس مصر - دور الـ١٦",
+  "venue": "ستاد هيئة قناة السويس، الإسماعيلية",
+  "channel": "",
+  "status": "scheduled",
+  "start": "2026-12-31T15:00:00+02:00",
+  "sourceNote": "التاريخ وفق الاتحاد المصري لكرة القدم؛ الموعد والملعب حسب يلاكورة وبطولات.",
+  "sources": [
+    {
+      "name": "الاتحاد المصري لكرة القدم",
+      "url": "https://www.efa.com.eg/LiveMatchSurface/Details/4612468",
+      "covers": "date"
+    },
+    {
+      "name": "يلاكورة",
+      "url": "https://www.yallakora.com/egyptian-league/3031/news/579877/%D8%B5%D8%AF%D8%A7%D9%85-%D9%81%D9%8A-%D8%A7%D9%84%D9%83%D8%A3%D8%B3-%D9%85%D9%88%D8%B9%D8%AF-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84%D8%A9-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D8%B3%D9%82%D9%88%D8%B7-%D8%A3%D9%85%D8%A7%D9%85-%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2",
+      "covers": "kickoff and venue"
+    },
+    {
+      "name": "بطولات",
+      "url": "https://www.btolat.com/news/419098",
+      "covers": "kickoff and venue"
+    }
   ]
 };
 

@@ -532,6 +532,19 @@
       '<div class="btn-row"><a class="btn gold" style="flex:1" href="#/predict">توقع النتيجة</a><a class="btn ghost" style="flex:1" href="#/matches">تفاصيل الماتش</a></div></div>';
   }
 
+  function cupFixtureCard() {
+    if (typeof CUP_MATCH === 'undefined' || !CUP_MATCH) return '';
+    var m = CUP_MATCH;
+    return '<section class="section"><div class="section-head"><h2>مباراة كأس مصر القادمة</h2><span class="board-sub">مباراة رسمية</span></div>' +
+      '<div class="card card-gold">' +
+      '<div class="match-top"><span class="pill">' + esc(m.competition) + '</span><span>' + esc(fmtDay(m.start)) + '</span></div>' +
+      '<div class="teams"><span class="team">' + esc(m.home) + '</span><span class="vs">ضد</span><span class="team">' + esc(m.away) + '</span></div>' +
+      '<div class="match-when">' + esc(fmtFullDate(m.start)) + ' — بتوقيت القاهرة</div>' +
+      '<div class="meta-grid"><div class="meta-row">' + icon('pin') + '<span>الملعب: <b>' + esc(m.venue) + '</b></span></div></div>' +
+      '<div class="note">' + esc(m.sourceNote) + '</div>' +
+      '</div></section>';
+  }
+
   function episodeCard(e, hideDate) {
     var tall = e.type === 'reel';
     return '<article class="ep" data-id="' + e.id + '" role="button" tabindex="0" aria-label="' + esc(e.t) + '">' +
@@ -905,6 +918,7 @@
     var reminder = store('reminder');
     var on = reminder && reminder.matchId === m.id;
     return nextMatchCard() +
+      cupFixtureCard() +
       (matchEnded(m) ? manOfMatchBlock(m) : '') +
       todayBlock() +
       '<div class="card" style="margin-top:12px">' +
