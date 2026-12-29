@@ -3,10 +3,10 @@
    الأخبار: مصادر مصرية (اليوم السابع، صدى البلد، المصري اليوم، الوطن سبورت، وعي)
    الماتشات: دوري أبطال أفريقيا + الدوري المصري */
 
-const UPDATED = '2026-12-29T19:12:00+02:00';
+const UPDATED = '2026-12-29T23:14:09+02:00';
 
 /* رقم النسخة — لازم يطابق اللي في version.json عشان التحديث يشتغل */
-const APP_VERSION = '2026-12-29.129';
+const APP_VERSION = '2026-12-29.130';
 
 /* إعدادات التطبيق — مشروع Supabase (مجاني) */
 const SHAWT_CONFIG = {
@@ -236,9 +236,9 @@ const TODAY = {
       "away": "بترول أسيوط",
       "comp": "الدوري المصري - الجولة ١٣",
       "start": "2026-12-29T17:00:00+02:00",
-      "status": "live",
-      "hs": 0,
-      "as": 0
+      "status": "finished",
+      "hs": 1,
+      "as": 1
     },
     {
       "id": "egypl-2026-12-29-talaea-ceramica",
@@ -246,9 +246,9 @@ const TODAY = {
       "away": "سيراميكا كليوباترا",
       "comp": "الدوري المصري - الجولة ١٣",
       "start": "2026-12-29T17:00:00+02:00",
-      "status": "live",
-      "hs": 0,
-      "as": 0
+      "status": "finished",
+      "hs": 1,
+      "as": 1
     },
     {
       "id": "egypl-2026-12-29-modern-masry",
@@ -256,7 +256,9 @@ const TODAY = {
       "away": "المصري",
       "comp": "الدوري المصري - الجولة ١٣",
       "start": "2026-12-29T20:00:00+02:00",
-      "status": "scheduled"
+      "status": "finished",
+      "hs": 0,
+      "as": 0
     },
     {
       "id": "egypl-2026-12-29-zed-smouha",
@@ -264,7 +266,9 @@ const TODAY = {
       "away": "سموحة",
       "comp": "الدوري المصري - الجولة ١٣",
       "start": "2026-12-29T20:00:00+02:00",
-      "status": "scheduled"
+      "status": "finished",
+      "hs": 1,
+      "as": 0
     }
   ],
   "rest": [],
@@ -275,12 +279,16 @@ const TODAY = {
       "url": "https://www.egyptianproleague.com/league/matches"
     },
     {
+      "name": "رابطة الأندية المصرية المحترفة",
+      "url": "https://www.egyptianproleague.com/league/standing"
+    },
+    {
       "name": "Ahram Online",
       "url": "https://english.ahram.org.eg/NewsContent/6/51/586706/Sports/Egyptian-Football/Egyptian-Premier-League-fixtures-amp;-results-Matc.aspx"
     },
     {
-      "name": "Youm7",
-      "url": "https://www.youm7.com/story/2026/12/29/%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%89-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%8013-%D8%A8%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A/7670990"
+      "name": "YallaKora",
+      "url": "https://www.yallakora.com/egyptian-league/3031/news/580140/"
     }
   ],
   "previous": {
@@ -356,328 +364,327 @@ const TEST_PREDICTIONS = {
 const LEAGUE = {
   "name": "الدوري المصري الممتاز",
   "season": "2026/2027",
-  "round": 12,
-  "updated": "2026-12-27T08:26:50+02:00",
+  "round": 13,
+  "updated": "2026-12-29T23:14:09+02:00",
   "sources": [
     "https://www.egyptianproleague.com/league/standing",
-    "https://english.ahram.org.eg/NewsContentP/6/586409/Sports/Egyptian-Premier-League-results-amp;-fixtures-Matc.aspx",
     "https://www.egyptianproleague.com/league/matches",
-    "https://www.annahar.com/sports/football/378124/ترتيب-الدوري-المصري-بعد-تعادل-الأهلي-ضد-سيراميكا-كليوباترا",
-    "https://www.yallakora.com/egyptian-league/3031/news/579445/"
+    "https://english.ahram.org.eg/NewsContent/6/51/586706/Sports/Egyptian-Football/Egyptian-Premier-League-fixtures-amp;-results-Matc.aspx",
+    "https://www.yallakora.com/egyptian-league/3031/news/580140/"
   ],
-  "verificationNote": "تم التحقق مباشرة من صفحة الترتيب الرسمية للدوري الممتاز في ٢٧ ديسمبر ٢٠٢٦ الساعة ٠٨:٢١ بتوقيت القاهرة. الصفحة الرسمية هي مصدر الحقيقة للترتيب. غزل المحلة: ١٢ مباراة، ٣ فوز، ٣ تعادل، ٦ هزيمة، له ١٠، عليه ١٦، ١٢ نقطة، المركز ١٣.",
+  "verificationNote": "تم التحقق مباشرة من صفحة الترتيب الرسمية لرابطة الأندية المصرية المحترفة بعد اكتمال مباريات الجولة ١٣، بتاريخ 2026-12-29T23:14:09+02:00 بتوقيت القاهرة. الصفحة الرسمية هي مصدر الحقيقة للترتيب. لعبت الفرق العشرون ١٣ مباراة. النتائج العشر للجولة من الأهرام أونلاين، ونتائج الثلاثاء مؤكدة أيضًا في صفحة المباريات الرسمية.",
   "rows": [
     {
       "t": "بيراميدز",
-      "pl": 12,
-      "w": 11,
+      "pl": 13,
+      "w": 12,
       "d": 1,
       "l": 0,
-      "gf": 25,
+      "gf": 26,
       "ga": 4,
-      "pts": 34,
+      "pts": 37,
       "p": 1
     },
     {
       "t": "الأهلي",
-      "pl": 12,
-      "w": 8,
+      "pl": 13,
+      "w": 9,
       "d": 3,
       "l": 1,
-      "gf": 23,
+      "gf": 26,
       "ga": 12,
-      "pts": 27,
+      "pts": 30,
       "p": 2
     },
     {
       "t": "الزمالك",
-      "pl": 12,
+      "pl": 13,
       "w": 8,
       "d": 2,
-      "l": 2,
+      "l": 3,
       "gf": 15,
-      "ga": 7,
+      "ga": 8,
       "pts": 26,
       "p": 3
     },
     {
-      "t": "الاتحاد السكندري",
-      "pl": 12,
+      "t": "سيراميكا كليوباترا",
+      "pl": 13,
       "w": 6,
       "d": 4,
-      "l": 2,
-      "gf": 16,
-      "ga": 9,
+      "l": 3,
+      "gf": 19,
+      "ga": 13,
       "pts": 22,
       "p": 4
     },
     {
-      "t": "سيراميكا كليوباترا",
-      "pl": 12,
-      "w": 6,
-      "d": 3,
-      "l": 3,
-      "gf": 18,
-      "ga": 12,
-      "pts": 21,
-      "p": 5
-    },
-    {
       "t": "مودرن سبورت",
-      "pl": 12,
+      "pl": 13,
       "w": 6,
-      "d": 3,
+      "d": 4,
       "l": 3,
       "gf": 16,
       "ga": 11,
-      "pts": 21,
+      "pts": 22,
+      "p": 5
+    },
+    {
+      "t": "الاتحاد السكندري",
+      "pl": 13,
+      "w": 6,
+      "d": 4,
+      "l": 3,
+      "gf": 16,
+      "ga": 12,
+      "pts": 22,
       "p": 6
     },
     {
       "t": "زد",
-      "pl": 12,
-      "w": 5,
+      "pl": 13,
+      "w": 6,
       "d": 3,
       "l": 4,
-      "gf": 16,
+      "gf": 17,
       "ga": 14,
-      "pts": 18,
+      "pts": 21,
       "p": 7
     },
     {
-      "t": "المصري",
-      "pl": 12,
-      "w": 4,
-      "d": 5,
-      "l": 3,
+      "t": "الشرقية إنبي",
+      "pl": 13,
+      "w": 6,
+      "d": 2,
+      "l": 5,
       "gf": 18,
-      "ga": 15,
-      "pts": 17,
+      "ga": 19,
+      "pts": 20,
       "p": 8
     },
     {
-      "t": "الشرقية إنبي",
-      "pl": 12,
+      "t": "المقاولون العرب",
+      "pl": 13,
       "w": 5,
-      "d": 2,
-      "l": 5,
-      "gf": 17,
-      "ga": 19,
-      "pts": 17,
+      "d": 4,
+      "l": 4,
+      "gf": 16,
+      "ga": 13,
+      "pts": 19,
       "p": 9
     },
     {
-      "t": "المقاولون العرب",
-      "pl": 12,
+      "t": "المصري",
+      "pl": 13,
       "w": 4,
-      "d": 4,
-      "l": 4,
-      "gf": 15,
-      "ga": 13,
-      "pts": 16,
+      "d": 6,
+      "l": 3,
+      "gf": 18,
+      "ga": 15,
+      "pts": 18,
       "p": 10
     },
     {
       "t": "البنك الأهلي",
-      "pl": 12,
+      "pl": 13,
       "w": 4,
       "d": 4,
-      "l": 4,
+      "l": 5,
       "gf": 15,
-      "ga": 14,
+      "ga": 15,
       "pts": 16,
       "p": 11
     },
     {
       "t": "سموحة",
-      "pl": 12,
+      "pl": 13,
       "w": 4,
       "d": 4,
-      "l": 4,
+      "l": 5,
       "gf": 7,
-      "ga": 7,
+      "ga": 8,
       "pts": 16,
       "p": 12
     },
     {
       "t": "غزل المحلة",
-      "pl": 12,
-      "w": 3,
+      "pl": 13,
+      "w": 4,
       "d": 3,
       "l": 6,
-      "gf": 10,
+      "gf": 11,
       "ga": 16,
-      "pts": 12,
+      "pts": 15,
       "p": 13
     },
     {
       "t": "وادي دجلة",
-      "pl": 12,
+      "pl": 13,
       "w": 1,
-      "d": 8,
+      "d": 9,
       "l": 3,
-      "gf": 11,
-      "ga": 13,
-      "pts": 11,
+      "gf": 12,
+      "ga": 14,
+      "pts": 12,
       "p": 14
     },
     {
       "t": "القناة",
-      "pl": 12,
+      "pl": 13,
       "w": 1,
-      "d": 7,
+      "d": 8,
       "l": 4,
       "gf": 13,
       "ga": 18,
-      "pts": 10,
+      "pts": 11,
       "p": 15
     },
     {
       "t": "طلائع الجيش",
-      "pl": 12,
+      "pl": 13,
       "w": 2,
-      "d": 4,
+      "d": 5,
       "l": 6,
-      "gf": 7,
-      "ga": 15,
-      "pts": 10,
+      "gf": 8,
+      "ga": 16,
+      "pts": 11,
       "p": 16
     },
     {
       "t": "سماد أبو قير",
-      "pl": 12,
+      "pl": 13,
       "w": 2,
       "d": 4,
-      "l": 6,
+      "l": 7,
       "gf": 5,
-      "ga": 13,
+      "ga": 14,
       "pts": 10,
       "p": 17
     },
     {
       "t": "بتروجيت",
-      "pl": 12,
+      "pl": 13,
       "w": 2,
-      "d": 3,
+      "d": 4,
       "l": 7,
       "gf": 13,
       "ga": 23,
-      "pts": 9,
+      "pts": 10,
       "p": 18
     },
     {
       "t": "بترول أسيوط",
-      "pl": 12,
+      "pl": 13,
       "w": 1,
-      "d": 3,
+      "d": 4,
       "l": 8,
-      "gf": 6,
-      "ga": 18,
-      "pts": 6,
+      "gf": 7,
+      "ga": 19,
+      "pts": 7,
       "p": 19
     },
     {
       "t": "الجونة",
-      "pl": 12,
+      "pl": 13,
       "w": 0,
       "d": 4,
-      "l": 8,
+      "l": 9,
       "gf": 9,
-      "ga": 22,
+      "ga": 23,
       "pts": 4,
       "p": 20
     }
   ],
   "roundResults": [
     {
-      "home": "بترول أسيوط",
-      "away": "الشرقية إنبي",
-      "hs": 1,
-      "as": 2,
-      "d": "2026-12-22",
-      "src": "الأهرام أونلاين",
-      "u": "https://english.ahram.org.eg/NewsContentP/6/586409/Sports/Egyptian-Premier-League-results-amp;-fixtures-Matc.aspx"
-    },
-    {
-      "home": "أبو قير للأسمدة",
-      "away": "وادي دجلة",
-      "hs": 0,
-      "as": 0,
-      "d": "2026-12-22",
-      "src": "الأهرام أونلاين",
-      "u": "https://english.ahram.org.eg/NewsContentP/6/586409/Sports/Egyptian-Premier-League-results-amp;-fixtures-Matc.aspx"
-    },
-    {
-      "home": "غزل المحلة",
-      "away": "المقاولون العرب",
-      "hs": 1,
-      "as": 1,
-      "d": "2026-12-22",
-      "src": "الأهرام أونلاين",
-      "u": "https://english.ahram.org.eg/NewsContentP/6/586409/Sports/Egyptian-Premier-League-results-amp;-fixtures-Matc.aspx"
-    },
-    {
-      "home": "البنك الأهلي",
-      "away": "القناة",
-      "hs": 2,
-      "as": 2,
-      "d": "2026-12-22",
-      "src": "الأهرام أونلاين",
-      "u": "https://english.ahram.org.eg/NewsContentP/6/586409/Sports/Egyptian-Premier-League-results-amp;-fixtures-Matc.aspx"
-    },
-    {
-      "home": "المصري",
-      "away": "الجونة",
-      "hs": 5,
-      "as": 2,
-      "d": "2026-12-23",
-      "src": "الأهرام أونلاين",
-      "u": "https://english.ahram.org.eg/NewsContentP/6/586409/Sports/Egyptian-Premier-League-results-amp;-fixtures-Matc.aspx"
-    },
-    {
-      "home": "سموحة",
-      "away": "بيراميدز",
-      "hs": 0,
-      "as": 0,
-      "d": "2026-12-23",
-      "src": "الأهرام أونلاين",
-      "u": "https://english.ahram.org.eg/NewsContentP/6/586409/Sports/Egyptian-Premier-League-results-amp;-fixtures-Matc.aspx"
-    },
-    {
-      "home": "الزمالك",
-      "away": "طلائع الجيش",
+      "home": "الشرقية إنبي",
+      "away": "البنك الأهلي",
       "hs": 1,
       "as": 0,
-      "d": "2026-12-23",
-      "src": "الأهرام أونلاين",
-      "u": "https://english.ahram.org.eg/NewsContentP/6/586409/Sports/Egyptian-Premier-League-results-amp;-fixtures-Matc.aspx"
+      "d": "2026-12-27",
+      "src": "Ahram Online",
+      "u": "https://english.ahram.org.eg/NewsContentP/6/586706/Sports/Egyptian-Premier-League-results-amp;-fixtures-Matc.aspx"
     },
     {
-      "home": "الاتحاد السكندري",
-      "away": "زد",
-      "hs": 2,
+      "home": "بيراميدز",
+      "away": "الزمالك",
+      "hs": 1,
       "as": 0,
-      "d": "2026-12-24",
-      "src": "الأهرام أونلاين",
-      "u": "https://english.ahram.org.eg/NewsContentP/6/586409/Sports/Egyptian-Premier-League-results-amp;-fixtures-Matc.aspx"
+      "d": "2026-12-27",
+      "src": "Ahram Online",
+      "u": "https://english.ahram.org.eg/NewsContentP/6/586706/Sports/Egyptian-Premier-League-results-amp;-fixtures-Matc.aspx"
     },
     {
-      "home": "سيراميكا كليوباترا",
-      "away": "الأهلي",
-      "hs": 2,
-      "as": 2,
-      "d": "2026-12-24",
-      "src": "الأهرام أونلاين",
-      "u": "https://english.ahram.org.eg/NewsContentP/6/586409/Sports/Egyptian-Premier-League-results-amp;-fixtures-Matc.aspx"
+      "home": "المقاولون العرب",
+      "away": "أبو قير للأسمدة",
+      "hs": 1,
+      "as": 0,
+      "d": "2026-12-28",
+      "src": "Ahram Online",
+      "u": "https://english.ahram.org.eg/NewsContentP/6/586706/Sports/Egyptian-Premier-League-results-amp;-fixtures-Matc.aspx"
     },
     {
-      "home": "بتروجيت",
-      "away": "مودرن سبورت",
+      "home": "الجونة",
+      "away": "غزل المحلة",
       "hs": 0,
       "as": 1,
-      "d": "2026-12-24",
-      "src": "الأهرام أونلاين",
-      "u": "https://english.ahram.org.eg/NewsContentP/6/586409/Sports/Egyptian-Premier-League-results-amp;-fixtures-Matc.aspx"
+      "d": "2026-12-28",
+      "src": "Ahram Online",
+      "u": "https://english.ahram.org.eg/NewsContentP/6/586706/Sports/Egyptian-Premier-League-results-amp;-fixtures-Matc.aspx"
+    },
+    {
+      "home": "الأهلي",
+      "away": "الاتحاد السكندري",
+      "hs": 3,
+      "as": 0,
+      "d": "2026-12-28",
+      "src": "Ahram Online",
+      "u": "https://english.ahram.org.eg/NewsContentP/6/586706/Sports/Egyptian-Premier-League-results-amp;-fixtures-Matc.aspx"
+    },
+    {
+      "home": "القناة",
+      "away": "بتروجيت",
+      "hs": 0,
+      "as": 0,
+      "d": "2026-12-28",
+      "src": "Ahram Online",
+      "u": "https://english.ahram.org.eg/NewsContentP/6/586706/Sports/Egyptian-Premier-League-results-amp;-fixtures-Matc.aspx"
+    },
+    {
+      "home": "طلائع الجيش",
+      "away": "سيراميكا كليوباترا",
+      "hs": 1,
+      "as": 1,
+      "d": "2026-12-29",
+      "src": "رابطة الأندية المصرية المحترفة",
+      "u": "https://www.egyptianproleague.com/league/matches"
+    },
+    {
+      "home": "وادي دجلة",
+      "away": "بترول أسيوط",
+      "hs": 1,
+      "as": 1,
+      "d": "2026-12-29",
+      "src": "رابطة الأندية المصرية المحترفة",
+      "u": "https://www.egyptianproleague.com/league/matches"
+    },
+    {
+      "home": "زد",
+      "away": "سموحة",
+      "hs": 1,
+      "as": 0,
+      "d": "2026-12-29",
+      "src": "رابطة الأندية المصرية المحترفة",
+      "u": "https://www.egyptianproleague.com/league/matches"
+    },
+    {
+      "home": "مودرن سبورت",
+      "away": "المصري",
+      "hs": 0,
+      "as": 0,
+      "d": "2026-12-29",
+      "src": "رابطة الأندية المصرية المحترفة",
+      "u": "https://www.egyptianproleague.com/league/matches"
     }
   ],
   "roundPending": 0

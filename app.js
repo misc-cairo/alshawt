@@ -972,7 +972,7 @@
       }).join('') +
       (LEAGUE.roundPending ? '<div class="note">فاضل ' + LEAGUE.roundPending + ' ماتشات في الجولة — شوفها في «مباريات اليوم».</div>' : '') +
       '</section>' +
-      '<div class="note">الأرقام متطابقة حسابيًا (النقاط = ٣×فوز + تعادل لكل فريق) بعد اكتمال الجولة ١٢.</div>';
+      '<div class="note">الأرقام متطابقة حسابيًا (النقاط = ٣×فوز + تعادل لكل فريق) بعد اكتمال الجولة ' + LEAGUE.round + '.</div>';
   }
 
   function resultRow(p) {
