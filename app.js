@@ -948,7 +948,7 @@
   function globalResultsBlock() {
     if (typeof GLOBAL_RESULTS === 'undefined' || !GLOBAL_RESULTS || !GLOBAL_RESULTS.length) return '';
     return '<section class="section"><div class="section-head"><h2>آخر النتائج</h2>' +
-      '<span class="board-sub">نتايج مختارة حتى ٢٨ ديسمبر — مصر وإنجلترا واليابان والإمارات والجزائر</span></div>' +
+      '<span class="board-sub">نتايج مختارة حتى ٣٠ ديسمبر. مصر وإنجلترا واليابان وأستراليا والإمارات والجزائر</span></div>' +
       GLOBAL_RESULTS.map(globalResultRow).join('') +
       '</section>';
   }
