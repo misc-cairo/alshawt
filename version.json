@@ -1,5 +1,5 @@
 {
-  "v": "2026-12-31.137",
-  "built": "2026-12-31T14:58:07+02:00",
-  "note": "Immediate source-only update: added the verified official Zamalek starting XI for the Dec 31 Egypt Cup match. Replaced the prior projected-lineup news card with the official XI; kept the five-demands club-position statement first. No deployment or database-table changes."
+  "v": "2026-12-31.138",
+  "built": "2026-12-31T17:18:24+02:00",
+  "note": "Immediate source-only update: recorded the verified 0-1 Egypt Cup final score for Zamalek vs Sharqia Enppi and Seif Elkhashab’s 67th-minute goal, attributed to FilGoal and Youm7. Preserved the five-demands club-position statement first and kept all data changes within the app source. No Supabase-table changes."
 }

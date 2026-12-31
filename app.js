@@ -535,13 +535,16 @@
   function cupFixtureCard() {
     if (typeof CUP_MATCH === 'undefined' || !CUP_MATCH) return '';
     var m = CUP_MATCH;
-    return '<section class="section"><div class="section-head"><h2>مباراة كأس مصر القادمة</h2><span class="board-sub">مباراة رسمية</span></div>' +
+    var ended = m.status === 'finished' && matchHasScore(m);
+    return '<section class="section"><div class="section-head"><h2>' + (ended ? 'نتيجة مباراة كأس مصر' : 'مباراة كأس مصر القادمة') + '</h2><span class="board-sub">' + (ended ? 'انتهت' : 'مباراة رسمية') + '</span></div>' +
       '<div class="card card-gold">' +
-      '<div class="match-top"><span class="pill">' + esc(m.competition) + '</span><span>' + esc(fmtDay(m.start)) + '</span></div>' +
+      '<div class="match-top"><span class="pill">' + esc(m.competition) + '</span><span>' + (ended ? 'انتهت' : esc(fmtDay(m.start))) + '</span></div>' +
       '<div class="teams"><span class="team">' + esc(m.home) + '</span><span class="vs">ضد</span><span class="team">' + esc(m.away) + '</span></div>' +
-      '<div class="match-when">' + esc(fmtFullDate(m.start)) + ' — بتوقيت القاهرة</div>' +
+      '<div class="match-when">' + (ended ? 'نتيجة المباراة — ' : '') + esc(fmtFullDate(m.start)) + ' — بتوقيت القاهرة</div>' +
+      (ended ? '<div style="margin-top:12px">' + resultRow(m) + '</div>' : '') +
       '<div class="meta-grid"><div class="meta-row">' + icon('pin') + '<span>الملعب: <b>' + esc(m.venue) + '</b></span></div></div>' +
-      '<div class="note">' + esc(m.sourceNote) + '</div>' +
+      (m.resultNote ? '<div class="note">' + esc(m.resultNote) + '</div>' : '') +
+      '<div class="note">' + esc(m.sourceNote || '') + '</div>' +
       '</div></section>';
   }
 
@@ -572,6 +575,13 @@
         '<div class="absence-note">تظهر الأسماء بحسب ما أوردته المصادر، والعلامة الخضراء لما أكده المدرب.</div>' +
         '<div class="absence-list">' + rows + '</div>' +
         '<div class="news-meta"><span class="src">مصادر صحفية</span><span>' + esc(fmtDate(n.d)) + '</span></div></section>';
+    }
+    if (Array.isArray(n.sourceLinks) && n.sourceLinks.length) {
+      var sourceLinks = n.sourceLinks.map(function (s) {
+        return '<a class="src" href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.name) + '</a>';
+      }).join('');
+      return '<div class="news-item"><div class="news-title">' + esc(n.t) + '</div>' +
+        '<div class="news-meta">' + sourceLinks + '<span>' + esc(fmtDate(n.d)) + '</span></div></div>';
     }
     var inner = '<div class="news-title">' + esc(n.t) + '</div>' +
       '<div class="news-meta"><span class="src">' + esc(n.s) + '</span><span>' + esc(fmtDate(n.d)) + '</span></div>';
