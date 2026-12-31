@@ -1,5 +1,5 @@
 {
-  "v": "2026-12-31.135",
-  "built": "2026-12-31T00:28:48+02:00",
-  "note": "Time-display correction only: keep the verified Dec 31 Zamalek–Sharqia Enppi Cup kickoff at 15:00 Cairo time and force 24-hour display so Arabic locale formatting does not label it as 03:00 AM. Source-only; no deployment."
+  "v": "2026-12-31.136",
+  "built": "2026-12-31T08:29:15+02:00",
+  "note": "Routine source update: corrected the Dec 31 Egyptian league-day block from the official fixture page; added EFA Cup referee crew; kept Omar Gaber availability conditional on the reported final fitness test; added two verified Dec 30 global results. Kept standings at Round 13 because no later Egyptian round is complete. The source episode list carries the three verified official-channel videos. Source-only; no deployment."
 }
