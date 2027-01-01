@@ -3,10 +3,10 @@
    الأخبار: مصادر مصرية (اليوم السابع، صدى البلد، المصري اليوم، الوطن سبورت، وعي)
    الماتشات: دوري أبطال أفريقيا + الدوري المصري */
 
-const UPDATED = '2026-12-31T17:18:24+02:00';
+const UPDATED = '2027-01-01T08:39:20+02:00';
 
 /* رقم النسخة — لازم يطابق اللي في version.json عشان التحديث يشتغل */
-const APP_VERSION = '2026-12-31.138';
+const APP_VERSION = '2027-01-01.139';
 
 /* إعدادات التطبيق — مشروع Supabase (مجاني) */
 const SHAWT_CONFIG = {
@@ -26,6 +26,7 @@ const LINKS = {
 const TOPICS = ['الكل', 'جديد', 'حلقة كاملة', 'تحليل', 'تحكيم', 'سخرية', 'أخبار وانتقالات', 'جمهور'];
 
 const EPISODES = [
+  {"id": "4BGbXjFVhZY", "t": "ذكرى جميلة للزمالك في ٢٠٢٦، وأمنية ببطولة أفريقية في ٢٠٢٧ | الشوط التالت", "topic": "جمهور", "type": "reel", "d": "2026-12-31T21:03:19+02:00", "ar": "vertical"},
   {"id": "XipjqhAX8Ng", "t": "حقيقة استثمار تركي آل الشيخ في الزمالك وشركة الكرة! كواليس شراكة المليون دولار في إنجلترا 🏹🤍❤️", "topic": "جمهور", "type": "video", "d": "2026-12-30", "ar": "wide"},
   {"id": "E7XnxriY8Dg", "t": "الأهلي بقى فرع الزمالك الرسمي؟ 😂 قصف جبهة ساخر بعد عرض استعارة خوان بيزيرا 🏹🤍❤️", "topic": "جمهور", "type": "reel", "d": "2026-12-30T00:02:27+02:00", "ar": "vertical"},
   {"id": "aS8Sl50MBqI", "t": "هو الزمالك بقى كل ما يتزنق يستنى حد ينقذه؟! رسالة نارية بعد تصريحات شيكابالا ودعم ممدوح عباس 🏹🤍❤️", "topic": "تحليل", "type": "reel", "d": "2026-12-29T22:01:50+02:00", "ar": "vertical"},
@@ -84,6 +85,8 @@ const NEWS = [
   {"t": "بيان الزمالك في تطبيق زملكاوي يطرح خمسة مطالب لاتحاد الكرة: إعادة تشكيل لجنة الحكام، والتحقيق في أدائها، وعدم تعيين محمد الغازي، ومراجعة إنذار شيكو بانزا وطرد معتمد جمال، ونشر معايير الاختيار. هذه مطالب النادي كما وردت في البيان.", "s": "تطبيق زملكاوي الرسمي", "cat": "الزمالك", "d": "2026-12-24", "u": "https://zamalkawy.fans/news/8514"},
   {"t": "الاتحاد المصري لكرة القدم: لجنة التظلمات قبلت تظلم معتمد جمال شكلًا وموضوعًا، وألغت إيقافه ثلاث مباريات واكتفت بإيقافه مباراة واحدة وتغريمه ١٠ آلاف جنيه.", "s": "الاتحاد المصري لكرة القدم", "cat": "الزمالك", "d": "2026-12-29", "u": "https://www.efa.com.eg/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D8%AA%D8%B8%D9%84%D9%85%D8%A7%D8%AA-%D8%AA%D8%B5%D8%AF%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1%D9%87%D8%A7-%D8%A8%D8%B4%D8%A3%D9%86-%D8%A7%D9%84%D8%AA%D8%B8%D9%84%D9%85-%D8%A7%D9%84%D9%85%D9%82%D8%AF%D9%85-%D9%85%D9%86-%D8%A7%D9%84%D9%83%D8%A7%D8%A8%D8%AA%D9%86-%D9%85%D8%B9%D8%AA%D9%85%D8%AF-%D8%AC%D9%85%D8%A7%D9%84/"},
   {"t": "في الجول واليوم السابع: خسر الزمالك أمام الشرقية إنبي ٠-١ في دور الـ١٦ لكأس مصر. سجل سيف الخشاب هدف الشرقية إنبي في الدقيقة ٦٧.", "s": "في الجول؛ اليوم السابع", "cat": "الزمالك", "d": "2026-12-31", "u": "https://www.filgoal.com/matches/380696/over/%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A9-%D8%A5%D9%86%D8%A8%D9%8A-%D9%81%D9%8A-%D9%83%D8%A3%D8%B3-%D9%85%D8%B5%D8%B1", "u2": "https://www.youm7.com/story/2026/12/31/%D8%A5%D9%86%D8%A8%D9%8A-%D9%8A%D8%B5%D8%B9%D9%82-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%81%D9%8A-%D9%83%D8%A3%D8%B3-%D9%85%D8%B5%D8%B1-%D8%B1%D9%83%D9%84%D8%A9-%D8%AC%D8%B2%D8%A7%D8%A1-%D8%B6%D8%A7%D8%A6%D8%B9%D8%A9-%D9%88%D9%87%D8%AF%D9%81/7675494", "sourceLinks": [{"name": "في الجول", "url": "https://www.filgoal.com/matches/380696/over/%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A9-%D8%A5%D9%86%D8%A8%D9%8A-%D9%81%D9%8A-%D9%83%D8%A3%D8%B3-%D9%85%D8%B5%D8%B1"}, {"name": "اليوم السابع", "url": "https://www.youm7.com/story/2026/12/31/%D8%A5%D9%86%D8%A8%D9%8A-%D9%8A%D8%B5%D8%B9%D9%82-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%81%D9%8A-%D9%83%D8%A3%D8%B3-%D9%85%D8%B5%D8%B1-%D8%B1%D9%83%D9%84%D8%A9-%D8%AC%D8%B2%D8%A7%D8%A1-%D8%B6%D8%A7%D8%A6%D8%B9%D8%A9-%D9%88%D9%87%D8%AF%D9%81/7675494"}]},
+  {"t": "الموقع الرسمي للزمالك نقل عن معتمد جمال، بعد الخسارة أمام الشرقية إنبي، أن إهدار الفرص والإجهاد والغيابات أثّرت في المباراة. وقال إن محمد إسماعيل اشتكى من شد بالخلفية ومحمد فرج من شد بالسمانة، وإن أحمد شريف شعر بآلام في السمانة. هذه إفادة المدرب وليست تقريرًا طبيًا يحدد مدة غياب.", "s": "الموقع الرسمي لنادي الزمالك، ناقلًا عن معتمد جمال", "cat": "الزمالك", "d": "2026-12-31", "u": "https://www.zamaleksc.com/news/17221"},
+  {"t": "الموقع الرسمي للزمالك نقل عن الجهاز الطبي أن عمر جابر غاب عن قائمة مباراة الشرقية إنبي بسبب آلام في العضلة الضامة، بعد مشاركته أمام بيراميدز رغم الآلام. التقرير لا يحدد موعد عودته أو جاهزيته للمباراة المقبلة.", "s": "الموقع الرسمي لنادي الزمالك، ناقلًا عن الجهاز الطبي", "cat": "الزمالك", "d": "2026-12-31", "u": "https://www.zamaleksc.com/news/17216"},
   {"t": "الزمالك أعلن تشكيله الأساسي لمباراة كأس مصر أمام الشرقية إنبي عبر حسابه الرسمي على إنستجرام. التشكيل: مهدي سليمان، محمود بنتايج، محمد إسماعيل، أحمد حسام، محمد فرج، محمد شحاتة، عبد الله السعيد، محمد حمد، أحمد إيشو، أحمد شريف، عدي الدباغ.", "s": "الحساب الرسمي لنادي الزمالك على إنستجرام (@zscofficial)", "cat": "الزمالك", "d": "2026-12-31", "u": "https://www.instagram.com/p/DhnPsdlsym8/?hl=en"},
   {"t": "في الجول قالت إن الاجتماع اتفق على مباراة المصري وبيراميدز يوم ٢١ يناير في مصر، ثم يواجه الفائز الزمالك في نهائي الدوحة يوم ٢٧ يناير. لكن مدير الكرة بالزمالك قال لصدى البلد إن النادي أُبلغ بموعد النهائي فقط، ولم يتم الاتفاق معه على تفاصيل أخرى. صدى البلد أورد أيضًا تفاصيل نصف النهائي في الإسماعيلية؛ لذلك تظل التفاصيل متضاربة بين التقريرين، وليست إعلانًا رسميًا منشورًا من اتحاد الكرة.", "s": "في الجول؛ صدى البلد", "cat": "الزمالك", "d": "2026-12-30", "u": "https://www.filgoal.com/articles/545259", "u2": "https://www.elbalad.news/7237968"},
   {"t": "الموقع الرسمي للزمالك أعلن أن الفريق الأول أنهى تدريبه الأخير عصر الأربعاء استعدادًا للشرقية إنبي. وقال النادي إن الجهاز خفّض الحمل البدني، ثم أجرى تدريبات خططية وتقسيمة فنية. هذا لا يتضمن إعلان التشكيل.", "s": "الموقع الرسمي لنادي الزمالك", "cat": "الزمالك", "d": "2026-12-30", "u": "https://www.zamaleksc.com/news/17195", "u2": "https://koraplus.com/article/142419/%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%8A%D8%AE%D8%AA%D8%AA%D9%85-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8%D8%A7%D8%AA%D9%87-%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A9-%D8%A5%D9%86%D8%A8%D9%8A-%D9%88%D8%AA%D8%AE%D9%81%D9%8A%D9%81-%D8%A7%D9%84%D8%AD%D9%85%D9%84-%D8%A7%D9%84%D8%A8%D8%AF%D9%86%D9%8A-%D9%84%D9%84%D8%A7%D8%B9%D8%A8%D9%8A%D9%86"},
@@ -141,6 +144,9 @@ const NEWS = [
 const GLOBAL_CATS = ['الكل', 'إنجليزي', 'إسباني', 'أبطال أوروبا', 'الدوري المصري', 'أفريقي', 'عالمي'];
 
 const GLOBAL_NEWS = [
+  {"t": "مواعيد الجمعة ١ يناير: الأهلي يواجه منتخب السويس بتروجت في كأس مصر الساعة ٥ مساءً بتوقيت القاهرة، وليدز يستضيف إيفرتون الساعة ١٠ مساءً. مواعيد المباراتين وفق مصادر الاتحاد والأهلي والدوري الإنجليزي وBBC.", "s": "الاتحاد المصري؛ الأهلي؛ Premier League؛ BBC Sport", "cat": "عالمي", "d": "2027-01-01", "u": "https://www.bbc.co.uk/sport/football/scores-fixtures/2027-01-01"},
+  {"t": "ESPN أفادت باتفاق ريال مدريد ومانشستر يونايتد على انتقال اللاعب الشاب JJ Gabriel إلى أكاديمية ريال مدريد، مع ترتيب مالي وبند بيع لاحق بحسب التقرير. هذا تقرير صحفي وليس إعلانًا من الناديين.", "s": "ESPN", "cat": "إسباني", "d": "2026-12-31", "u": "https://www.espn.com/soccer/story/_/id/50929590/jj-gabriel-deal-man-united-real-madrid"},
+  {"t": "أعلنت أُلسان HD تعيين توني بوبوفيتش مدربًا للفريق الأول لموسم ٢٠٢٧. نقلت وكالة AAP ويونهاب الخبر، وقالت التقارير إن التعيين يجعله أول مدرب أجنبي في تاريخ النادي.", "s": "وكالة AAP؛ يونهاب", "cat": "عالمي", "d": "2026-12-31", "u": "https://aapnews.aap.com.au/news/popovic-confirms-asian-move-after-quitting-socceroos"},
   {"t": "إنتر ميامي أعلن ضم الظهير الأرجنتيني إلياس بايز من أتلانتا يونايتد مقابل ١٫٥ مليون دولار. وقال النادي إن عقده يمتد حتى نهاية ٢٠٢٨ مع خيارات للتمديد.", "s": "Inter Miami CF", "cat": "MLS", "d": "2026-12-30", "u": "https://www.intermiamicf.com/news/inter-miami-cf-acquires-defender-elias-baez-from-atlanta-united-fc"},
   {"t": "نابولي أعلن انتقال لورينزو لوكا إلى جنوى على سبيل الإعارة مع خيار شراء وخيار مقابل لصالح نابولي.", "s": "SSC Napoli", "cat": "إيطالي", "d": "2026-12-30", "u": "https://sscnapoli.it/en/news/lorenzo-lucca-al-genoa"},
   {"t": "بي بي سي سبورت أفاد بأن بريستول سيتي عيّن آرون رامسي مدربًا رئيسيًا بعقد يمتد ثلاث سنوات ونصف.", "s": "BBC Sport", "cat": "إنجليزي", "d": "2026-12-30", "u": "https://www.bbc.co.uk/sport/football/articles/cmx203le9gzqo"},
@@ -260,11 +266,11 @@ const GLOBAL_NEWS = [
    وباقي ماتشات اليوم في قسم قابل للفتح تحته. */
 /* مباريات اليوم والنتائج السابقة: جدول الجولة ١٣ من اتحاد الكرة والأهرام؛ النتائج من مصادرها الرسمية */
 const TODAY = {
-  "day": "2026-12-31",
-  "label": "الخميس ٣١ ديسمبر ٢٠٢٦",
+  "day": "2027-01-01",
+  "label": "الجمعة ١ يناير ٢٠٢٧",
   "matches": [],
   "rest": [],
-  "emptyMessage": "لا توجد مباريات بالدوري المصري اليوم",
+  "emptyMessage": "مفيش ماتشات للزمالك النهاردة",
   "sources": [
     {
       "name": "رابطة الأندية المصرية المحترفة",
@@ -805,6 +811,15 @@ const PAST_MATCHES = [
 /* نتايج عالمية — مش أرشيف الزمالك. بتظهر في قسم «آخر النتائج» في صفحة الماتشات.
    المصادر: فيفا (مركز الماتش) + BBC Sport، ١٦ ديسمبر ٢٠٢٦ */
 const GLOBAL_RESULTS = [
+  {"id": "auckland-fc-adelaide-united-1-2-2027-01-01", "home": "Auckland", "away": "Adelaide United", "hs": 1, "as": 2, "comp": "A-League Men", "dateLabel": "١ يناير", "src": "BBC Sport؛ TNT Sports", "note": "انتهت المباراة.", "srcUrl": "https://www.bbc.com/sport/football/live/cm3ww8747wlyt", "srcUrl2": "https://www.tntsports.co.uk/football/a-league/2026-2027/auckland-fc-adelaide-united_mtc21909536/live.shtml"},
+  {"id": "a-league-women-central-coast-melbourne-city-0-1-2026-12-31", "home": "Central Coast Mariners", "away": "Melbourne City", "hs": 0, "as": 1, "comp": "A-League Women", "dateLabel": "٣١ ديسمبر", "src": "A-Leagues official", "note": "سجلت كيلي ماكغرورتي هدف الفوز في الدقيقة ٧١ وفق تقرير الرابطة.", "srcUrl": "https://aleagues.com.au/news/super-sub-scores-nye-winner-as-city-title-defence-kicks-into-gear/"},
+  {"id": "a-league-men-central-coast-melbourne-city-2-5-2026-12-31", "home": "Central Coast Mariners", "away": "Melbourne City", "hs": 2, "as": 5, "comp": "A-League Men", "dateLabel": "٣١ ديسمبر", "src": "A-Leagues official (AAP)", "note": "تقرير الرابطة يذكر أهداف سيتي الخمسة.", "srcUrl": "https://aleagues.com.au/news/city-provide-the-fireworks-in-nye-drubbing-of-mariners/"},
+  {"id": "saudi-pro-ettifaq-al-fayha-2-1-2026-12-31", "home": "الاتفاق", "away": "الفيحاء", "hs": 2, "as": 1, "comp": "الدوري السعودي - الجولة ١٧", "dateLabel": "٣١ ديسمبر", "src": "BBC Sport؛ رابطة الدوري السعودي", "note": "انتهت المباراة.", "srcUrl": "https://www.bbc.co.uk/sport/football/scores-fixtures/2026-12-31", "srcUrl2": "https://www.spl.com.sa/en/fixtures-results"},
+  {"id": "saudi-pro-al-kholood-al-hazem-1-3-2026-12-31", "home": "الخلود", "away": "الحزم", "hs": 1, "as": 3, "comp": "الدوري السعودي - الجولة ١٧", "dateLabel": "٣١ ديسمبر", "src": "BBC Sport؛ رابطة الدوري السعودي", "note": "انتهت المباراة.", "srcUrl": "https://www.bbc.co.uk/sport/football/scores-fixtures/2026-12-31", "srcUrl2": "https://www.spl.com.sa/en/fixtures-results"},
+  {"id": "saudi-pro-al-ittihad-al-taawoun-2-2-2026-12-31", "home": "الاتحاد", "away": "التعاون", "hs": 2, "as": 2, "comp": "الدوري السعودي - الجولة ١٧", "dateLabel": "٣١ ديسمبر", "src": "BBC Sport؛ رابطة الدوري السعودي", "note": "انتهت المباراة.", "srcUrl": "https://www.bbc.co.uk/sport/football/scores-fixtures/2026-12-31", "srcUrl2": "https://www.spl.com.sa/en/fixtures-results"},
+  {"id": "egypt-cup-pyramids-national-bank-1-0-2026-12-31", "home": "بيراميدز", "away": "البنك الأهلي", "hs": 1, "as": 0, "comp": "كأس مصر - دور الـ١٦", "dateLabel": "٣١ ديسمبر", "src": "وكالة الأنباء السعودية؛ اليوم السابع", "note": "تأهل بيراميدز إلى ربع النهائي.", "srcUrl": "https://www.spa.gov.sa/N2769340", "srcUrl2": "https://www.youm7.com/story/2026/12/31/%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2-%D9%8A%D9%87%D8%B2%D9%85-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-1-0-%D9%88%D9%8A%D8%AA%D8%A3%D9%87%D9%84-%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D9%81%D9%8A/7675639"},
+  {"id": "jamaica-premier-league-dunbeholden-montego-bay-2-2-2026-12-30", "home": "Dunbeholden FC", "away": "Montego Bay United", "hs": 2, "as": 2, "comp": "الدوري الجامايكي الممتاز", "dateLabel": "٣٠ ديسمبر", "src": "Jamaica Observer", "note": "أوردت الصحيفة عودة مونتيغو باي من تأخر بهدفين.", "srcUrl": "https://www.jamaicaobserver.com/2026/12/30/waterhouse-hammer-chapelton-maroons-6-1-join-leaders-atop-jpl/"},
+  {"id": "jamaica-premier-league-humble-lion-treasure-beach-1-1-2026-12-30", "home": "Humble Lion FC", "away": "Treasure Beach FC", "hs": 1, "as": 1, "comp": "الدوري الجامايكي الممتاز", "dateLabel": "٣٠ ديسمبر", "src": "Jamaica Observer", "note": "التقرير يذكر أن الفريقين تعادلا للمرة الثانية هذا الموسم.", "srcUrl": "https://www.jamaicaobserver.com/2026/12/30/waterhouse-hammer-chapelton-maroons-6-1-join-leaders-atop-jpl/"},
   {"id": "premier-league-coventry-brentford-2026-12-30", "home": "كوفنتري سيتي", "away": "برينتفورد", "hs": 1, "as": 3, "comp": "الدوري الإنجليزي الممتاز - الجولة ١٨", "dateLabel": "٣٠ ديسمبر", "src": "Premier League", "note": "", "srcUrl": "https://www.premierleague.com/en/matches/premier-league/2026-27", "srcUrl2": "https://www.bbc.co.uk/sport/football/scores-fixtures/2026-12-30"},
   {"id": "premier-league-crystal-palace-bournemouth-2026-12-30", "home": "كريستال بالاس", "away": "بورنموث", "hs": 0, "as": 2, "comp": "الدوري الإنجليزي الممتاز - الجولة ١٨", "dateLabel": "٣٠ ديسمبر", "src": "Premier League", "note": "", "srcUrl": "https://www.premierleague.com/en/matches/premier-league/2026-27", "srcUrl2": "https://www.bbc.co.uk/sport/football/scores-fixtures/2026-12-30"},
   {"id": "premier-league-fulham-arsenal-2026-12-30", "home": "فولهام", "away": "أرسنال", "hs": 1, "as": 2, "comp": "الدوري الإنجليزي الممتاز - الجولة ١٨", "dateLabel": "٣٠ ديسمبر", "src": "Premier League", "note": "", "srcUrl": "https://www.premierleague.com/en/matches/premier-league/2026-27", "srcUrl2": "https://www.bbc.co.uk/sport/football/scores-fixtures/2026-12-30"},

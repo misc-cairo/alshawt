@@ -1,5 +1,5 @@
 {
-  "v": "2026-12-31.138",
-  "built": "2026-12-31T17:18:24+02:00",
-  "note": "Immediate source-only update: recorded the verified 0-1 Egypt Cup final score for Zamalek vs Sharqia Enppi and Seif Elkhashab’s 67th-minute goal, attributed to FilGoal and Youm7. Preserved the five-demands club-position statement first and kept all data changes within the app source. No Supabase-table changes."
+  "v": "2027-01-01.139",
+  "built": "2027-01-01T08:39:20+02:00",
+  "note": "Daily source package: device-local Matches date, no-Zamalek-match and nearest-fixture message, verified official channel Short, Zamalek post-match and medical reports, and routine verified global results and news. Five-demands statement remains first. Round 13 standings unchanged because the official table was not readable. No Supabase video-table writes."
 }

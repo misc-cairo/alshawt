@@ -842,8 +842,20 @@
       '<div class="note">أهم أخبار اليوم من إنجلترا وإسبانيا ودوري أبطال أوروبا ومصر وأفريقيا — بتتحدّث يوميًا.</div>';
   }
 
-  function cairoToday() {
-    try { return new Intl.DateTimeFormat('en-CA', { timeZone: 'Africa/Cairo' }).format(new Date()); } catch (e) { return ''; }
+  function deviceToday() {
+    try {
+      var parts = new Intl.DateTimeFormat('en-CA', { year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date());
+      var out = {};
+      parts.forEach(function (p) { if (p.type !== 'literal') out[p.type] = p.value; });
+      return out.year + '-' + out.month + '-' + out.day;
+    } catch (e) {
+      var d = new Date();
+      return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+    }
+  }
+  function deviceTodayLabel() {
+    try { return new Intl.DateTimeFormat('ar-EG-u-nu-latn', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(new Date()); }
+    catch (e) { return deviceToday(); }
   }
 
   function matchRow(m) {
@@ -884,7 +896,13 @@
 
   function todayBlock() {
     if (typeof TODAY === 'undefined' || !TODAY) return '';
-    var list = Array.isArray(TODAY.matches) ? TODAY.matches.slice().sort(function (a, b) { return new Date(a.start) - new Date(b.start); }) : [];
+    var todayKey = deviceToday();
+    var list = (TODAY.day === todayKey && Array.isArray(TODAY.matches) ? TODAY.matches.slice() : []).filter(function (m) {
+      var p = new Intl.DateTimeFormat('en-CA', { year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date(m.start));
+      var d = {};
+      p.forEach(function (x) { if (x.type !== 'literal') d[x.type] = x.value; });
+      return d.year + '-' + d.month + '-' + d.day === todayKey;
+    }).sort(function (a, b) { return new Date(a.start) - new Date(b.start); });
     var zam = [], rest = [];
     list.forEach(function (m) { ((m.home + m.away).indexOf('الزمالك') > -1 ? zam : rest).push(m); });
     var restBlock = (TODAY.rest && TODAY.rest.length)
@@ -896,15 +914,17 @@
         }).join('') +
         '</details>'
       : '';
-    var prev = (TODAY.previous && Array.isArray(TODAY.previous.matches) && TODAY.previous.matches.length)
+    var prev = (TODAY.day === todayKey && TODAY.previous && Array.isArray(TODAY.previous.matches) && TODAY.previous.matches.length)
       ? '<div class="prev-head"><b>نتايج امبارح</b><span>' + esc(TODAY.previous.label || '') + '</span></div>' +
         TODAY.previous.matches.map(matchRow).join('')
       : '';
-    var empty = list.length ? '' : '<div class="note">' + esc(TODAY.emptyMessage || 'مفيش ماتشات دوري مصري النهاردة') + '</div>';
-    var stale = cairoToday() === TODAY.day ? '' : '<div class="note">دي بيانات ' + esc(TODAY.label) + ' — القسم بيتحدّث كل يوم.</div>';
+    var empty = list.length ? '' : '<div class="note">مفيش ماتشات للزمالك النهاردة</div>';
+    var next = NEXT_MATCH && new Date(NEXT_MATCH.start).getTime() >= Date.now()
+      ? '<div class="note">أقرب ماتش للزمالك: ' + esc(NEXT_MATCH.home) + ' × ' + esc(NEXT_MATCH.away) + '، ' + esc(fmtFullDate(NEXT_MATCH.start)) + ' بتوقيت القاهرة.</div>' : '';
+    var noZamalek = zam.length ? '' : (list.length ? '<div class="note">مفيش ماتشات للزمالك النهاردة</div>' : '');
     return '<section class="section"><div class="section-head"><h2>مباريات اليوم</h2>' +
-      '<span class="board-sub">' + esc(TODAY.label) + ' — بتوقيت القاهرة</span></div>' +
-      zam.concat(rest).map(matchRow).join('') + empty + restBlock + stale + prev +
+      '<span class="board-sub">' + esc(deviceTodayLabel()) + '</span></div>' +
+      zam.concat(rest).map(matchRow).join('') + empty + noZamalek + next + restBlock + prev +
       '</section>';
   }
 
