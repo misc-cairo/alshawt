@@ -3,10 +3,10 @@
    الأخبار: مصادر مصرية (اليوم السابع، صدى البلد، المصري اليوم، الوطن سبورت، وعي)
    الماتشات: دوري أبطال أفريقيا + الدوري المصري */
 
-const UPDATED = '2027-01-01T17:33:09+02:00';
+const UPDATED = '2027-01-01T18:23:42+02:00';
 
 /* رقم النسخة — لازم يطابق اللي في version.json عشان التحديث يشتغل */
-const APP_VERSION = '2027-01-01.140';
+const APP_VERSION = '2027-01-01.141';
 
 /* إعدادات التطبيق — مشروع Supabase (مجاني) */
 const SHAWT_CONFIG = {
@@ -637,11 +637,9 @@ const NEXT_MATCH = {
   "start": "2027-01-04T20:00:00+02:00",
   "confirmedLeagueFixtureOnly": true,
   "sources": [
-    "https://www.zamaleksc.com/",
     "https://egyptianproleague.com/team/23/detials/2/matches"
   ],
-  "venueStatus": "unconfirmed",
-  "venueNote": "تم إخفاء الملعب مؤقتًا بسبب تعارض المصادر؛ وقت المباراة ما زال 20:00 بتوقيت القاهرة."
+  "venue": "ستاد هيئة قناة السويس — الإسماعيلية"
 };
 
 const CUP_MATCH = {
