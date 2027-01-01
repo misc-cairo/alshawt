@@ -3,10 +3,10 @@
    الأخبار: مصادر مصرية (اليوم السابع، صدى البلد، المصري اليوم، الوطن سبورت، وعي)
    الماتشات: دوري أبطال أفريقيا + الدوري المصري */
 
-const UPDATED = '2027-01-01T08:39:20+02:00';
+const UPDATED = '2027-01-01T17:33:09+02:00';
 
 /* رقم النسخة — لازم يطابق اللي في version.json عشان التحديث يشتغل */
-const APP_VERSION = '2027-01-01.139';
+const APP_VERSION = '2027-01-01.140';
 
 /* إعدادات التطبيق — مشروع Supabase (مجاني) */
 const SHAWT_CONFIG = {
@@ -632,7 +632,6 @@ const NEXT_MATCH = {
   "home": "الزمالك",
   "away": "وادي دجلة",
   "competition": "الدوري المصري - الجولة ١٤",
-  "venue": "ستاد القاهرة الدولي",
   "channel": "",
   "status": "scheduled",
   "start": "2027-01-04T20:00:00+02:00",
@@ -640,7 +639,9 @@ const NEXT_MATCH = {
   "sources": [
     "https://www.zamaleksc.com/",
     "https://egyptianproleague.com/team/23/detials/2/matches"
-  ]
+  ],
+  "venueStatus": "unconfirmed",
+  "venueNote": "تم إخفاء الملعب مؤقتًا بسبب تعارض المصادر؛ وقت المباراة ما زال 20:00 بتوقيت القاهرة."
 };
 
 const CUP_MATCH = {

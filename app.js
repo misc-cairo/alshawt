@@ -501,6 +501,9 @@
   function nextMatchCard() {
     var m = NEXT_MATCH;
     var ended = matchEnded(m);
+    var metaRows = (m.venue ? '<div class="meta-row">' + icon('pin') + '<span>الملعب: <b>' + esc(m.venue) + '</b></span></div>' : '') +
+      (m.channel ? '<div class="meta-row">' + icon('tv') + '<span>القناة: <b>' + esc(m.channel) + '</b></span></div>' : '');
+    var meta = metaRows ? '<div class="meta-grid">' + metaRows + '</div>' : '';
     if (ended) {
       return '<div class="card card-gold">' +
         '<div class="match-top"><span class="pill">' + esc(m.competition) + '</span><span>انتهت</span></div>' +
@@ -508,7 +511,7 @@
         '<div class="match-when">نتيجة المباراة — ' + esc(fmtFullDate(m.start)) + ' — بتوقيت القاهرة</div>' +
         '<div style="margin-top:12px">' + resultRow(m) + '</div>' +
         (m.note ? '<div class="note">' + esc(m.note) + '</div>' : '') +
-        '<div class="meta-grid"><div class="meta-row">' + icon('pin') + '<span>الملعب: <b>' + esc(m.venue) + '</b></span></div></div>' +
+        meta +
         '<div class="btn-row"><a class="btn ghost" style="flex:1" href="#/matches">تفاصيل المباراة</a></div>' +
         '</div>';
     }
@@ -518,7 +521,7 @@
         '<div class="match-top"><span class="pill">' + esc(m.competition) + '</span><span>' + statusLabel + '</span></div>' +
         '<div class="teams"><span class="team">' + esc(m.home) + '</span><span class="vs">ضد</span><span class="team">' + esc(m.away) + '</span></div>' +
         '<div class="match-when">' + statusLabel + ' — ' + esc(fmtFullDate(m.start)) + ' — بتوقيت القاهرة</div>' +
-        '<div class="meta-grid"><div class="meta-row">' + icon('pin') + '<span>الملعب: <b>' + esc(m.venue) + '</b></span></div></div>' +
+        meta +
         '<div class="btn-row"><a class="btn ghost" style="flex:1" href="#/matches">تفاصيل المباراة</a></div>' +
         '</div>';
     }
@@ -527,8 +530,7 @@
       '<div class="teams"><span class="team">' + esc(m.home) + '</span><span class="vs">ضد</span><span class="team">' + esc(m.away) + '</span></div>' +
       '<div class="match-when">' + esc(fmtFullDate(m.start)) + ' — بتوقيت القاهرة</div>' +
       countdownHtml() +
-      '<div class="meta-grid"><div class="meta-row">' + icon('pin') + '<span>الملعب: <b>' + esc(m.venue) + '</b></span></div>' +
-      (m.channel ? '<div class="meta-row">' + icon('tv') + '<span>القناة: <b>' + esc(m.channel) + '</b></span></div>' : '') + '</div>' +
+      meta +
       '<div class="btn-row"><a class="btn gold" style="flex:1" href="#/predict">توقع النتيجة</a><a class="btn ghost" style="flex:1" href="#/matches">تفاصيل الماتش</a></div></div>';
   }
 

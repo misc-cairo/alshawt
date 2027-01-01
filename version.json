@@ -1,5 +1,5 @@
 {
-  "v": "2027-01-01.139",
-  "built": "2027-01-01T08:39:20+02:00",
-  "note": "Daily source package: device-local Matches date, no-Zamalek-match and nearest-fixture message, verified official channel Short, Zamalek post-match and medical reports, and routine verified global results and news. Five-demands statement remains first. Round 13 standings unchanged because the official table was not readable. No Supabase video-table writes."
+  "v": "2027-01-01.140",
+  "built": "2027-01-01T17:33:09+02:00",
+  "note": "Source correction: Jan 4 Zamalek-Wadi Degla venue omitted from the match card while current listings disagree. The 20:00 Cairo time is retained. Other .139 content preserved. No Supabase video-table writes."
 }
