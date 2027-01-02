@@ -1,5 +1,5 @@
 {
-  "v": "2027-01-01.141",
-  "built": "2027-01-01T18:23:42+02:00",
-  "note": "Source correction: Jan 4 Zamalek-Wadi Degla match card now lists Suez Canal Authority Stadium in Ismailia after cross-checking the current league fixture schedule and corroborating reports. The 20:00 Cairo kickoff is retained. Other .140 content preserved. No Supabase video-table writes."
+  "v": "2027-01-02.142",
+  "built": "2027-01-02T08:27:37+02:00",
+  "note": "Daily source build: queued verified routine football updates, including attributed Zamalek reports and completed global results. The five-demands statement remains first. Jan 4 Zamalek-Wadi Degla venue remains Suez Canal Authority Stadium in Ismailia at 20:00 Cairo time. Unfinished women’s matches were not added as finals. No Supabase video-table writes."
 }
